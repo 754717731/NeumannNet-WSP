@@ -1,0 +1,9 @@
+# Core runtime dependencies (tested on Python 3.10–3.12, CUDA 12.1–12.6, and CPU)
+# Note: transformers >= 4.51 (Qwen3 architecture) requires PyTorch >= 2.6.0 for Pillar B GPU runs.
+torch>=2.6.0
+transformers>=4.51.0
+datasets>=2.20.0
+tokenizers>=0.20.0
+accelerate>=0.34.0
+numpy>=1.26.0
+matplotlib>=3.8.0

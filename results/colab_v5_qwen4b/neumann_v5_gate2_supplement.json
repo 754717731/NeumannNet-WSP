@@ -1,0 +1,127 @@
+{
+  "schema": "neumann_v5_gate2_supplement_v1",
+  "elapsed_sec": 349.5,
+  "F12_n200_gates": {
+    "fp32": {
+      "n_pairs": 200,
+      "suffix_len_causality_max_diff": 0.0,
+      "batch_indep_max_diff": 0.0
+    },
+    "native_bf16": {
+      "n_pairs": 200,
+      "suffix_len_causality_max_diff": 0.0,
+      "batch_indep_max_diff": 0.0
+    },
+    "w8a8": {
+      "n_pairs": 200,
+      "suffix_len_causality_max_diff": 0.0,
+      "batch_indep_max_diff": 0.0
+    }
+  },
+  "F12_simultaneous_two_slot_crosstalk": {
+    "both_slots_genuinely_active": true,
+    "ablate_slot2_diff_on_slot4_band_w8a8": 0.0,
+    "ablate_slot4_diff_on_slot2_band_w8a8": 0.0
+  },
+  "F9d_true_single_row_delete": {
+    "n_mounted_rows": 500,
+    "pre_delete_hits": "500/500",
+    "deleted_row0_valid_after": 0.0,
+    "remaining_499_hits_after": "499/499",
+    "remaining_499_max_diff": 0.0,
+    "compute_mode": "w8a8"
+  },
+  "B2_exact_same_gpu_matched_graft": {
+    "gpu": "NVIDIA GeForce RTX 4060 Ti",
+    "w0_sha256": "91e6502c7b75f2011e35650e5c275b3b3be9743edae1acf8e295d64007760f57",
+    "wt103_60_tokens": 30720,
+    "wt103_160_tokens": 81920,
+    "base_qwen3_4b": {
+      "wt103_60": 16.6492,
+      "wt103_160": 15.611,
+      "qa_200_200_100": {
+        "arc_challenge": {
+          "n": 200,
+          "acc": 0.86,
+          "ce_fires": null
+        },
+        "boolq": {
+          "n": 200,
+          "acc": 0.85,
+          "ce_fires": null
+        },
+        "mmlu_10subj": {
+          "n": 100,
+          "acc": 0.58,
+          "ce_fires": null,
+          "sensitive_subj_ce_fires": null
+        }
+      }
+    },
+    "A1_StdTrans_shared_residual": {
+      "wt103_60": 16.6559,
+      "delta_wt103_60_exact": 0.0067,
+      "qa_200_200_100": {
+        "arc_challenge": {
+          "n": 200,
+          "acc": 0.865,
+          "ce_fires": null
+        },
+        "boolq": {
+          "n": 200,
+          "acc": 0.855,
+          "ce_fires": null
+        },
+        "mmlu_10subj": {
+          "n": 100,
+          "acc": 0.58,
+          "ce_fires": null,
+          "sensitive_subj_ce_fires": null
+        }
+      },
+      "delta_arc_200": 0.005,
+      "delta_boolq_200": 0.005,
+      "delta_mmlu_100": 0.0
+    },
+    "B0_Neumann_shared_residual": {
+      "wt103_60": 27.3738,
+      "delta_wt103_60_exact": 10.7246,
+      "qa_200_200_100": {
+        "arc_challenge": {
+          "n": 200,
+          "acc": 0.85,
+          "ce_fires": null
+        },
+        "boolq": {
+          "n": 200,
+          "acc": 0.835,
+          "ce_fires": null
+        },
+        "mmlu_10subj": {
+          "n": 100,
+          "acc": 0.56,
+          "ce_fires": null,
+          "sensitive_subj_ce_fires": null
+        }
+      },
+      "delta_arc_200": -0.01,
+      "delta_boolq_200": -0.015,
+      "delta_mmlu_100": -0.02
+    }
+  },
+  "B3_same_gpu_L4_latency_ratios": {
+    "l4_neumann_bf16_ms_L256": {
+      "seed1": 75.52,
+      "seed2": 78.05,
+      "mean": 76.78
+    },
+    "l4_neumann_w8a8_ms_L256": {
+      "seed1": 114.59,
+      "seed2": 116.25,
+      "mean": 115.42
+    },
+    "l4_qwen3_think16k_ms": 653214.1,
+    "same_l4_ratio_bf16": 8507.6,
+    "same_l4_ratio_w8a8": 5659.5
+  }
+}

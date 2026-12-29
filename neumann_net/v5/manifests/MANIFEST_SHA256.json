@@ -1,0 +1,47 @@
+{
+  "counterfact": {
+    "total_raw_cf": 21919,
+    "excluded_mquake_overlap": 1044,
+    "excluded_duplicate_subject": 1077,
+    "clean_unique_pool": 19798,
+    "splits": {
+      "cf_train": {
+        "path": "neumann_net/v5/manifests/cf_train.jsonl",
+        "n": 4000,
+        "sha256": "d3d3d842bec64db3f1f40de0653d51c291a43869e355776529b73c32c94336c1"
+      },
+      "cf_dev_500": {
+        "path": "neumann_net/v5/manifests/cf_dev_500.jsonl",
+        "n": 500,
+        "sha256": "b5377212cba14460df7f8be322897dc07b3b2bc92f86857d3752fd7c264eea0f"
+      },
+      "cf_test_500_sealed": {
+        "path": "neumann_net/v5/manifests/cf_test_500_sealed.jsonl",
+        "n": 500,
+        "sha256": "625e968ed174d74bd9ff98a2015a6a8991ea0a6e6014d251330b9d3a883943ed"
+      }
+    }
+  },
+  "chomsky_arith": {
+    "chomsky_dev": {
+      "path": "neumann_net/v5/manifests/chomsky_dev.jsonl",
+      "n": 800,
+      "sha256": "071b2f3811011d516a103faccc6fb9018715746d5fdfc973c43dcf5d8144d939"
+    },
+    "chomsky_test_4000_sealed": {
+      "path": "neumann_net/v5/manifests/chomsky_test_4000_sealed.jsonl",
+      "n": 4000,
+      "sha256": "e477bf585277bf43d6d6f873907130fde8f4d2fc334903c9404afd8d8a82fcec"
+    },
+    "arith_dev": {
+      "path": "neumann_net/v5/manifests/arith_dev.jsonl",
+      "n": 100,
+      "sha256": "e034a444b5246ab625621e2cae22bbc93f4b14a4bc217e789bb57f0e1c08c455"
+    },
+    "arith_test_500_sealed": {
+      "path": "neumann_net/v5/manifests/arith_test_500_sealed.jsonl",
+      "n": 500,
+      "sha256": "6cbf88c92381a0b820d88d6bcf4c21e806b0b0e9df9c6f7169d82fbe812c82b1"
+    }
+  }
+}

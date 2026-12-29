@@ -1,0 +1,37 @@
+{
+  "d_addr": 256,
+  "max_hamming": 9,
+  "n_distances": 257,
+  "modes": {
+    "fp32": {
+      "exact_binary_01": true,
+      "exact_k_le_9_match": true,
+      "hits_count": 10,
+      "out_dtype": "torch.float32"
+    },
+    "native_bf16": {
+      "exact_binary_01": true,
+      "exact_k_le_9_match": true,
+      "hits_count": 10,
+      "out_dtype": "torch.bfloat16"
+    },
+    "w8_pc": {
+      "exact_binary_01": true,
+      "exact_k_le_9_match": true,
+      "hits_count": 10,
+      "out_dtype": "torch.float32"
+    },
+    "w8_pt": {
+      "exact_binary_01": true,
+      "exact_k_le_9_match": true,
+      "hits_count": 10,
+      "out_dtype": "torch.float32"
+    },
+    "w8a8": {
+      "exact_binary_01": true,
+      "exact_k_le_9_match": true,
+      "hits_count": 10,
+      "out_dtype": "torch.float32"
+    }
+  }
+}
