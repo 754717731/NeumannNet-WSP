@@ -75,6 +75,8 @@ Standard Transformers are engineered for continuous gradient descent in a single
 
 ## 2. Architectural Deep-Dive: `NeumannNet v5` vs. `Standard Transformer` (Module-by-Module Comparison)
 
+![Fig 0: NeumannNet v5 Dual-Rail Architecture & Micro-Modules](../figures/fig0_neumann_v5_architecture.png)
+
 Every core module, convolution/attention/MLP primitive, numerical invariant, and parameter budget is contrasted below against the exact executed source code (`neumann_net/v5/core_v5.py`, `neumann_net/v5/qwen_dualrail_v5.py`, `neumann_net/v5/stdtrans_wsp_core.py`).
 
 ### 2.1 Structural Comparison Matrix

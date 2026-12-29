@@ -46,7 +46,11 @@ With `Qwen3-4B`'s `4,022,468,096` weights **100% frozen** (full streaming SHA-25
 
 ---
 
-## 2. How `NeumannNet v5.4` Differs Structurally from a Standard Transformer
+## 2. Architecture Overview: `NeumannNet v5.4` vs. Standard Transformer
+
+![Fig 0: NeumannNet v5.4 Dual-Rail Neural Von Neumann Architecture](figures/fig0_neumann_v5_architecture.png)
+
+*(Editable vector source: [`figures/fig0_neumann_v5_architecture.svg`](figures/fig0_neumann_v5_architecture.svg) · generator: [`scripts/render_arch_diagram.py`](scripts/render_arch_diagram.py))*
 
 `NeumannNet` does **not** discard Transformer attention—`99.86%` of its weights remain a frozen `Qwen3-4B` semantic backbone. Instead, it attaches a physically decoupled digital motherboard (`core_v5.py`, `qwen_dualrail_v5.py`) introducing seven hardware-inspired primitives absent in standard Decoder Transformers:
 
@@ -125,13 +129,15 @@ NeumannNet-WSP/
 ├── requirements.txt                           # Python / PyTorch / Transformers dependencies
 ├── LICENSE                                    # MIT License
 ├── scripts/
-│   └── verify_repro.py                        # 1-command 10-second CPU integrity & figure verifier
+│   ├── verify_repro.py                        # 1-command 10-second CPU integrity & figure verifier
+│   └── render_arch_diagram.py                 # Publication-grade vector SVG + 2x PNG architecture renderer
 ├── docs/
 │   ├── NEUMANN_PHASE5_V5_NONTOY_REPORT.md     # Full technical report (v2.0, post-Gate-2 revision)
 │   ├── V5_MASTER_EXPERIMENTAL_BLUEPRINT.md    # Pre-registered Night-1 experimental blueprint
 │   ├── OPUS55_V5_PREFLIGHT_AUDIT.md           # Claude Opus 5.5 Gate-1 pre-flight audit (M1–M33)
 │   └── OPUS55_V5_FINAL_AUDIT.md               # Claude Opus 5.5 Gate-2 Round-1 & Round-2 audit (PASS)
 ├── figures/
+│   ├── fig0_neumann_v5_architecture.png       # Overall dual-rail architecture & micro-module diagram (PNG + SVG)
 │   ├── fig13_pillarA_same_agent_wsp_showdown.png
 │   └── fig14_neumann_v5_real_benchmarks_4b.png
 ├── neumann_net/
