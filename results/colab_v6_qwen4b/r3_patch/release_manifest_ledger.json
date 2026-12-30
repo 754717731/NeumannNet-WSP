@@ -1,0 +1,47 @@
+{
+  "schema": "neumann_v6_post_r3_release_manifest_ledger_v1",
+  "generated_at_utc": "2026-12-30T07:51:19Z",
+  "note": "Post-R3 F04/F07 guard (exact 4+5 manifest sets, unique seeds) & editorial hardening provenance ledger. Historical cloud run ledgers and R3 measurement outputs are preserved untouched.",
+  "sources_sha256": {
+    "neumann_net/v6/core_v6.py": "ee8cf4a059ea37373654d86237582260ead197785140dc4d9b9a0c4dcfdc90dc",
+    "neumann_net/v6/qwen_dualrail_v6.py": "a4b4abe42713abd1a64ab6cc9a7c872c2a460cc8e7c5631d7ad17fd591fde085",
+    "neumann_net/v6/run_v6_qwen4b_suite.py": "ddb6ea757a1b5caa05c7f0d96ed60c02a39378b0dfa1b7d3ace4a51d8f6e30ac",
+    "neumann_net/v6/run_v6_gate2_closure.py": "705397eded75de5b1c6b6ea040a523be34c648eccdee2b71f000bd9015944ae0",
+    "neumann_net/v6/run_v6_gate2_r3_patch.py": "3a7627ce32cd3db00aec379a09b32643d0e53d9e24dd1a894737ad91cdb56c8d",
+    "neumann_net/v6/plot_v6_figures.py": "f5f762e8e13d215649082bffce821ca1f635e40ed00c8c628d803a3ee8e1e086",
+    "neumann_net/v6/render_arch_v6_diagram.py": "81d7aadb020fb914f5380064cf3f2e64a875801e471c72e30ef7b164ff84eeaf"
+  },
+  "manifest_lockfiles_sha256": {
+    "neumann_net/v6/manifests/MANIFEST_SHA256.json": "1d045371fbd5dee2fc6894e7c0191bef17ee48e38e0ce35627e33b770e876c2b",
+    "neumann_net/v6/manifests/V5_MANIFEST_SHA256.json": "099ba8a779a69d8138de525336135dbbe4dfb813fd24cfff877e5144ca91a563"
+  },
+  "manifests_raw_bytes_sha256": {
+    "neumann_net/v6/manifests/chomsky_v6_ext_L512_L1024_sealed.jsonl": "2b34534e10b57b8f3c659630460951a0b52e69ceaea5d0bef00cf04389b8984a",
+    "neumann_net/v6/manifests/arith_v6_ext_256_512d_sealed.jsonl": "31f0fa66e9766a1a3191ace83bfadfcafb559099c94d6488e05f75a68bceebd5",
+    "neumann_net/v6/manifests/mquake_v6_catB_2hop_full240.jsonl": "62b4701cfed5059747b04f58278cefd040e828d91c939e52c82489bf8ababa03",
+    "neumann_net/v6/manifests/mquake_v6_catB_3hop_disjoint.jsonl": "035ea6daa19b2181328b7e3935c1d7447301b92af77dbecc1573277f20d8eb64",
+    "neumann_net/v5/manifests/cf_train.jsonl": "d3d3d842bec64db3f1f40de0653d51c291a43869e355776529b73c32c94336c1",
+    "neumann_net/v5/manifests/cf_dev_500.jsonl": "b5377212cba14460df7f8be322897dc07b3b2bc92f86857d3752fd7c264eea0f",
+    "neumann_net/v5/manifests/cf_test_500_sealed.jsonl": "625e968ed174d74bd9ff98a2015a6a8991ea0a6e6014d251330b9d3a883943ed",
+    "neumann_net/v5/manifests/chomsky_test_4000_sealed.jsonl": "e477bf585277bf43d6d6f873907130fde8f4d2fc334903c9404afd8d8a82fcec",
+    "neumann_net/v5/manifests/arith_test_500_sealed.jsonl": "6cbf88c92381a0b820d88d6bcf4c21e806b0b0e9df9c6f7169d82fbe812c82b1"
+  },
+  "docs_and_figures_sha256": {
+    "neumann_net/v6/NEUMANN_V6_REPORT.md": "eba54868bfbd7d0ca17a322fda4675b90092962b8fb59ca1970923cb49e44d37",
+    "figures/fig0_neumann_v6_architecture.svg": "3ec504594f5d124a3802af960a9e3933d82594063f8662d8de09ebe957b6cee8",
+    "figures/fig0_neumann_v6_architecture.png": "7dc5ef55e0698a922b9e23b2d65241cae51259cee4bd62a20dd07946c533ecf0",
+    "figures/fig15_neumann_v6_breakthroughs.png": "badce28e74a782a668c2e7d06f90c2d56f1ccf0728fa992ae62330963b180423"
+  },
+  "untouched_historical_ledgers_sha256": {
+    "results/colab_v6_qwen4b/test_eval_ledger.json": "2427f6b368b84df06de63cb08c21249e4a4913401e297eb3a0aafd88673c925d",
+    "results/colab_v6_qwen4b/closure/closure_ledger.json": "8182bb3388cdb52dbbd4bbe7cacefcd2647ad768e857c163edd7d15c3bf1f1cb",
+    "results/colab_v6_qwen4b/r3_patch/r3_patch_ledger.json": "c0d3f37a8013f891c7275810c8ee0dc7563ba838793696d737b5fe929a693e5f"
+  },
+  "untouched_r3_outputs_sha256": {
+    "results/colab_v6_qwen4b/r3_patch/neumann_v6_r3_patch_results.json": "60488c9303d6607f3d3a9ff95511afbfa80c45b7adfcc1b6beb8266aaa27f585",
+    "results/colab_v6_qwen4b/r3_patch/purged_svd_3200_entities.json": "c9d2761e9cbe9b47e49a460e3878c5e09a3ce6112a798ea50211ce122bc53980",
+    "results/colab_v6_qwen4b/r3_patch/mquake_v6_per_case_trace_r3.jsonl": "58292ff7cf092d0f976de45e075af0d141e25cfdb252f9e871b0ec6bf6416289",
+    "results/colab_v6_qwen4b/r3_patch/cf_ns_per_case_trace.jsonl": "4c541271e7fd424e7c8db50f805994ffd495a77b4fa7657b2b127de2aff4344f",
+    "results/colab_v6_qwen4b/r3_patch/cf_ssdr_34rel_per_case_trace.jsonl": "3abedde501f18e44fed61a32b25cf6d0a010c20463f29fdf61c2c63e2c42e6bf"
+  }
+}

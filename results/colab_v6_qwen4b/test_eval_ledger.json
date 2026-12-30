@@ -1,0 +1,29 @@
+{
+  "entries": [
+    {
+      "event": "run_started",
+      "started_at_utc": "2026-12-29T19:12:43Z",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "core_v6_sha256": "ee8cf4a059ea37373654d86237582260ead197785140dc4d9b9a0c4dcfdc90dc",
+      "qwen_dualrail_v6_sha256": "735fd2499b3623b31e2ded47850901c4ebef19edca257a48dd42ea4a927f2c00",
+      "runner_sha256": "59657fc88635d23c296b985f00f56cadce23eb0ab71c3342c8ee7265051ede3a"
+    },
+    {
+      "event": "run_completed",
+      "completed_at_utc": "2026-12-29T20:45:05Z",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "w0_sha256": "91e6502c7b75f2011e35650e5c275b3b3be9743edae1acf8e295d64007760f57",
+      "results_file": "neumann_v6_sealed_test_results.json",
+      "core_v6_sha256": "ee8cf4a059ea37373654d86237582260ead197785140dc4d9b9a0c4dcfdc90dc",
+      "qwen_dualrail_v6_sha256": "735fd2499b3623b31e2ded47850901c4ebef19edca257a48dd42ea4a927f2c00"
+    }
+  ]
+}

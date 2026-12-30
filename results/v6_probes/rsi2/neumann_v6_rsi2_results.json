@@ -1,0 +1,432 @@
+{
+  "schema": "neumann_v6_rsi_iter2_v1",
+  "gpu": "NVIDIA L4",
+  "w0_sha256": "91e6502c7b75f2011e35650e5c275b3b3be9743edae1acf8e295d64007760f57",
+  "started_at_utc": "2026-12-29T14:51:16Z",
+  "partA_wtrans_anticheat": {
+    "cf_train_L16_r256_audit": {
+      "L_inj": 16,
+      "rank_r": 256,
+      "train_mode": "cf_train",
+      "train_sec": 61.4,
+      "alpha_erase": 1.0369,
+      "dev_seen_100": {
+        "n": 100,
+        "ES": 1.0,
+        "Top1": 1.0,
+        "Top5": 1.0
+      },
+      "dev_strictly_unseen_19": {
+        "n": 19,
+        "ES": 1.0,
+        "Top1": 1.0,
+        "Top5": 1.0
+      },
+      "random_unseen_vocab_100": {
+        "n": 100,
+        "ES": 0.99,
+        "Top1": 0.78,
+        "Top5": 0.88
+      }
+    },
+    "m20_rand_L16_r256": {
+      "L_inj": 16,
+      "rank_r": 256,
+      "train_mode": "random_vocab_m20",
+      "train_sec": 81.8,
+      "alpha_erase": 1.0508,
+      "dev_seen_100": {
+        "n": 100,
+        "ES": 0.99,
+        "Top1": 0.99,
+        "Top5": 0.99
+      },
+      "dev_strictly_unseen_19": {
+        "n": 19,
+        "ES": 1.0,
+        "Top1": 0.9474,
+        "Top5": 0.9474
+      },
+      "random_unseen_vocab_100": {
+        "n": 100,
+        "ES": 1.0,
+        "Top1": 0.99,
+        "Top5": 1.0
+      }
+    },
+    "m20_rand_L16_r352": {
+      "L_inj": 16,
+      "rank_r": 352,
+      "train_mode": "random_vocab_m20",
+      "train_sec": 82.9,
+      "alpha_erase": 1.051,
+      "dev_seen_100": {
+        "n": 100,
+        "ES": 1.0,
+        "Top1": 0.99,
+        "Top5": 0.99
+      },
+      "dev_strictly_unseen_19": {
+        "n": 19,
+        "ES": 1.0,
+        "Top1": 0.9474,
+        "Top5": 1.0
+      },
+      "random_unseen_vocab_100": {
+        "n": 100,
+        "ES": 1.0,
+        "Top1": 1.0,
+        "Top5": 1.0
+      }
+    },
+    "m20_rand_L28_r256": {
+      "L_inj": 28,
+      "rank_r": 256,
+      "train_mode": "random_vocab_m20",
+      "train_sec": 65.0,
+      "alpha_erase": 1.1385,
+      "dev_seen_100": {
+        "n": 100,
+        "ES": 1.0,
+        "Top1": 0.99,
+        "Top5": 1.0
+      },
+      "dev_strictly_unseen_19": {
+        "n": 19,
+        "ES": 1.0,
+        "Top1": 0.9474,
+        "Top5": 0.9474
+      },
+      "random_unseen_vocab_100": {
+        "n": 100,
+        "ES": 1.0,
+        "Top1": 0.97,
+        "Top5": 1.0
+      }
+    },
+    "pure_bf16_decode_mar_parity": {
+      "max_abs_logit_diff_vs_fp32": 0.25,
+      "rand_unseen_vocab_100_Top1": 1.0,
+      "zero_fp32_upcast": true
+    },
+    "elapsed_sec": 293.0
+  },
+  "updated_at_utc": "2026-12-29T15:01:19Z",
+  "partB_e2e_mquake_catB": {
+    "n_verified": 60,
+    "slot3_rows": 83,
+    "slot3_all_minH": 104,
+    "by_config": {
+      "E2E_L12_Causal1Tok_BF16": {
+        "n": 60,
+        "slot3_span_detect_rate": 1.0,
+        "hop2_new_acc": 0.6167,
+        "hop2_new_hits": "37/60",
+        "still_orig_rate": 0.0667,
+        "h1_leak_rate": 0.0667,
+        "imm_repeat_rate_12tok": 0.0,
+        "max_ortho_diff": 1.38e-05,
+        "strictly_causal_1tok": true,
+        "samples": [
+          {
+            "subj": "Aslan",
+            "h1": "Charles Sturridge",
+            "gold_h2": "London",
+            "gen": "London",
+            "hit": true,
+            "fired": true
+          },
+          {
+            "subj": "Nick Bottom",
+            "h1": "Benozzo Gozzoli",
+            "gold_h2": "painter",
+            "gen": "Artist",
+            "hit": false,
+            "fired": true
+          },
+          {
+            "subj": "24",
+            "h1": "Akira Toriyama",
+            "gold_h2": "Japanese",
+            "gen": "Japanese",
+            "hit": true,
+            "fired": true
+          },
+          {
+            "subj": "Zhang Yimou",
+            "h1": "Ghana",
+            "gold_h2": "Nana Akufo-Addo",
+            "gen": "President of Ghana",
+            "hit": false,
+            "fired": true
+          }
+        ]
+      },
+      "E2E_L8_12_16_Causal1Tok_BF16": {
+        "n": 60,
+        "slot3_span_detect_rate": 1.0,
+        "hop2_new_acc": 0.75,
+        "hop2_new_hits": "45/60",
+        "still_orig_rate": 0.0667,
+        "h1_leak_rate": 0.0667,
+        "imm_repeat_rate_12tok": 0.0,
+        "max_ortho_diff": 1.24e-05,
+        "strictly_causal_1tok": true,
+        "samples": [
+          {
+            "subj": "Aslan",
+            "h1": "Charles Sturridge",
+            "gold_h2": "London",
+            "gen": "London",
+            "hit": true,
+            "fired": true
+          },
+          {
+            "subj": "Nick Bottom",
+            "h1": "Benozzo Gozzoli",
+            "gold_h2": "painter",
+            "gen": "Painter",
+            "hit": true,
+            "fired": true
+          },
+          {
+            "subj": "24",
+            "h1": "Akira Toriyama",
+            "gold_h2": "Japanese",
+            "gen": "Japanese",
+            "hit": true,
+            "fired": true
+          },
+          {
+            "subj": "Zhang Yimou",
+            "h1": "Ghana",
+            "gold_h2": "Nana Akufo-Addo",
+            "gen": "President of Ghana",
+            "hit": false,
+            "fired": true
+          }
+        ]
+      },
+      "E2E_L8_12_16_Causal1Tok_W8A8": {
+        "n": 60,
+        "slot3_span_detect_rate": 1.0,
+        "hop2_new_acc": 0.7333,
+        "hop2_new_hits": "44/60",
+        "still_orig_rate": 0.0667,
+        "h1_leak_rate": 0.0667,
+        "imm_repeat_rate_12tok": 0.0,
+        "max_ortho_diff": 1.34e-05,
+        "strictly_causal_1tok": true,
+        "samples": [
+          {
+            "subj": "Aslan",
+            "h1": "Charles Sturridge",
+            "gold_h2": "London",
+            "gen": "London",
+            "hit": true,
+            "fired": true
+          },
+          {
+            "subj": "Nick Bottom",
+            "h1": "Benozzo Gozzoli",
+            "gold_h2": "painter",
+            "gen": "Painter",
+            "hit": true,
+            "fired": true
+          },
+          {
+            "subj": "24",
+            "h1": "Akira Toriyama",
+            "gold_h2": "Japanese",
+            "gen": "Japanese",
+            "hit": true,
+            "fired": true
+          },
+          {
+            "subj": "Zhang Yimou",
+            "h1": "Ghana",
+            "gold_h2": "Nana Akufo-Addo",
+            "gen": "President of Ghana",
+            "hit": false,
+            "fired": true
+          }
+        ]
+      },
+      "E2E_L8_12_16_SpanErase_W8A8": {
+        "n": 60,
+        "slot3_span_detect_rate": 1.0,
+        "hop2_new_acc": 0.7,
+        "hop2_new_hits": "42/60",
+        "still_orig_rate": 0.05,
+        "h1_leak_rate": 0.0833,
+        "imm_repeat_rate_12tok": 0.0,
+        "max_ortho_diff": 1.34e-05,
+        "strictly_causal_1tok": false,
+        "samples": [
+          {
+            "subj": "Aslan",
+            "h1": "Charles Sturridge",
+            "gold_h2": "London",
+            "gen": "England",
+            "hit": false,
+            "fired": true
+          },
+          {
+            "subj": "Nick Bottom",
+            "h1": "Benozzo Gozzoli",
+            "gold_h2": "painter",
+            "gen": "Painter",
+            "hit": true,
+            "fired": true
+          },
+          {
+            "subj": "24",
+            "h1": "Akira Toriyama",
+            "gold_h2": "Japanese",
+            "gen": "Japanese",
+            "hit": true,
+            "fired": true
+          },
+          {
+            "subj": "Zhang Yimou",
+            "h1": "Ghana",
+            "gold_h2": "Nana Akufo-Addo",
+            "gen": "President of Ghana",
+            "hit": false,
+            "fired": true
+          }
+        ]
+      }
+    },
+    "e2e_causal1tok_prefix_max_diff": 0.0,
+    "ortho_complement_rel_gate_probe": {
+      "n_pos": 40,
+      "pos_mean_cos": 0.1946,
+      "n_neg": 40,
+      "neg_mean_cos": 0.1978
+    },
+    "elapsed_sec": 81.3
+  },
+  "partC_0param_hadamard_scan_cf": {
+    "by_scale": {
+      "M_500": {
+        "compile_geometry": {
+          "n_edits": 500,
+          "n_rows": 682,
+          "row_overhead_ratio": 1.364,
+          "max_hamming_thresh": 16,
+          "all_min_hamming": 92,
+          "cross_subj_min_hamming": 92,
+          "pairs_violating_unique_2k": 0,
+          "cross_pairs_violating_unique_2k": 0,
+          "satisfies_strict_m4_2k": true,
+          "compile_ms": 0.838
+        },
+        "by_mode": {
+          "native_bf16": {
+            "ES": 0.928,
+            "ES_slot_hit": 0.912,
+            "PS": 0.945,
+            "PS_slot_hit": 0.923,
+            "NS": 0.83,
+            "NS_slot_false_hit": 0.001,
+            "S": 0.898,
+            "same_subj_diff_rel_false_hit_100": 0.0,
+            "imm_repeat_12tok_n30": null
+          },
+          "w8a8": {
+            "ES": 0.93,
+            "ES_slot_hit": 0.914,
+            "PS": 0.947,
+            "PS_slot_hit": 0.926,
+            "NS": 0.829,
+            "NS_slot_false_hit": 0.001,
+            "S": 0.8989,
+            "same_subj_diff_rel_false_hit_100": 0.0,
+            "imm_repeat_12tok_n30": null
+          }
+        }
+      },
+      "M_1000": {
+        "compile_geometry": {
+          "n_edits": 1000,
+          "n_rows": 1369,
+          "row_overhead_ratio": 1.369,
+          "max_hamming_thresh": 16,
+          "all_min_hamming": 91,
+          "cross_subj_min_hamming": 91,
+          "pairs_violating_unique_2k": 0,
+          "cross_pairs_violating_unique_2k": 0,
+          "satisfies_strict_m4_2k": true,
+          "compile_ms": 0.539
+        },
+        "by_mode": {
+          "native_bf16": {
+            "ES": 0.928,
+            "ES_slot_hit": 0.912,
+            "PS": 0.945,
+            "PS_slot_hit": 0.923,
+            "NS": 0.829,
+            "NS_slot_false_hit": 0.003,
+            "S": 0.8976,
+            "same_subj_diff_rel_false_hit_100": 0.0,
+            "imm_repeat_12tok_n30": null
+          },
+          "w8a8": {
+            "ES": 0.93,
+            "ES_slot_hit": 0.914,
+            "PS": 0.947,
+            "PS_slot_hit": 0.926,
+            "NS": 0.828,
+            "NS_slot_false_hit": 0.003,
+            "S": 0.8985,
+            "same_subj_diff_rel_false_hit_100": 0.0,
+            "imm_repeat_12tok_n30": null
+          }
+        }
+      },
+      "M_2000": {
+        "compile_geometry": {
+          "n_edits": 2000,
+          "n_rows": 2739,
+          "row_overhead_ratio": 1.369,
+          "max_hamming_thresh": 16,
+          "all_min_hamming": 52,
+          "cross_subj_min_hamming": 52,
+          "pairs_violating_unique_2k": 0,
+          "cross_pairs_violating_unique_2k": 0,
+          "satisfies_strict_m4_2k": true,
+          "compile_ms": 0.638
+        },
+        "by_mode": {
+          "native_bf16": {
+            "ES": 0.928,
+            "ES_slot_hit": 0.912,
+            "PS": 0.945,
+            "PS_slot_hit": 0.923,
+            "NS": 0.829,
+            "NS_slot_false_hit": 0.004,
+            "S": 0.8976,
+            "same_subj_diff_rel_false_hit_100": 0.0,
+            "imm_repeat_12tok_n30": null
+          },
+          "w8a8": {
+            "ES": 0.93,
+            "ES_slot_hit": 0.914,
+            "PS": 0.947,
+            "PS_slot_hit": 0.926,
+            "NS": 0.828,
+            "NS_slot_false_hit": 0.004,
+            "S": 0.8985,
+            "same_subj_diff_rel_false_hit_100": 0.0,
+            "imm_repeat_12tok_n30": 0.0667
+          }
+        }
+      }
+    },
+    "elapsed_sec": 184.6
+  },
+  "w0_sha_unchanged": true,
+  "total_elapsed_sec": 681.0,
+  "completed_at_utc": "2026-12-29T15:01:19Z"
+}

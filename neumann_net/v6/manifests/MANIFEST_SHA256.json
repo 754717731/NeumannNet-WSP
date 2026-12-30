@@ -1,0 +1,18 @@
+{
+  "chomsky_v6_ext_L512_L1024_sealed.jsonl": {
+    "rows": 400,
+    "sha256": "2b34534e10b57b8f3c659630460951a0b52e69ceaea5d0bef00cf04389b8984a"
+  },
+  "arith_v6_ext_256_512d_sealed.jsonl": {
+    "rows": 50,
+    "sha256": "31f0fa66e9766a1a3191ace83bfadfcafb559099c94d6488e05f75a68bceebd5"
+  },
+  "mquake_v6_catB_2hop_full240.jsonl": {
+    "rows": 240,
+    "sha256": "62b4701cfed5059747b04f58278cefd040e828d91c939e52c82489bf8ababa03"
+  },
+  "mquake_v6_catB_3hop_disjoint.jsonl": {
+    "rows": 202,
+    "sha256": "035ea6daa19b2181328b7e3935c1d7447301b92af77dbecc1573277f20d8eb64"
+  }
+}

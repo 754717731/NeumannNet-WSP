@@ -1,0 +1,49 @@
+{
+  "completed_at_utc": "2026-12-30T07:10:22Z",
+  "results_file": "neumann_v6_r3_patch_results.json",
+  "results_sha256": "60488c9303d6607f3d3a9ff95511afbfa80c45b7adfcc1b6beb8266aaa27f585",
+  "artifact_sha256": {
+    "neumann_v6_r3_patch_results.json": "60488c9303d6607f3d3a9ff95511afbfa80c45b7adfcc1b6beb8266aaa27f585",
+    "purged_svd_3200_entities.json": "c9d2761e9cbe9b47e49a460e3878c5e09a3ce6112a798ea50211ce122bc53980",
+    "mquake_v6_per_case_trace_r3.jsonl": "58292ff7cf092d0f976de45e075af0d141e25cfdb252f9e871b0ec6bf6416289",
+    "cf_ns_per_case_trace.jsonl": "4c541271e7fd424e7c8db50f805994ffd495a77b4fa7657b2b127de2aff4344f",
+    "cf_ssdr_34rel_per_case_trace.jsonl": "3abedde501f18e44fed61a32b25cf6d0a010c20463f29fdf61c2c63e2c42e6bf"
+  },
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "model_id": "Qwen/Qwen3-4B",
+  "tokenizer_vocab_size": 151669,
+  "model_config_sha256": "43d83ba2da427e3834888cf68b76775f73b03c5943b81c96bdaa3aad89542ff0",
+  "seed": 0,
+  "w0_sha256": "91e6502c7b75f2011e35650e5c275b3b3be9743edae1acf8e295d64007760f57",
+  "ckpt_v54_seed0_sha256": "68675880fa0f1ecf179e10fef1f26330da33d89bf60f83f80dc771cebb3e5012",
+  "ckpt_v60_seed0_sha256": "600d8836b458f494bfe4ec3cbd2dbc27db7345ac7af9343b1e86ac2750145925",
+  "ast_and_source_sha256": {
+    "core_v6.py": {
+      "passed": true,
+      "methods_checked": 19,
+      "sha256": "ee8cf4a059ea37373654d86237582260ead197785140dc4d9b9a0c4dcfdc90dc"
+    },
+    "qwen_dualrail_v6.py": {
+      "passed": true,
+      "methods_checked": 19,
+      "sha256": "a4b4abe42713abd1a64ab6cc9a7c872c2a460cc8e7c5631d7ad17fd591fde085"
+    },
+    "run_v6_qwen4b_suite.py_sha256": "471548f813aa9f131f5ea6f1984f6cd485857ef431f251b8524a0ade5e8409a1",
+    "run_v6_gate2_closure.py_sha256": "c7d731674f0dd87c7e143a5c39006e03091dc9f81011acfb07d344002aa85b8b",
+    "run_v6_gate2_r3_patch.py_sha256": "2976ef9cdbe7e09654ccb311b8d95c6aa05017f7edd0927fe9af0bb40d8e8ff2"
+  },
+  "manifest_sha256": {
+    "v6/chomsky_v6_ext_L512_L1024_sealed.jsonl": "2b34534e10b57b8f3c659630460951a0b52e69ceaea5d0bef00cf04389b8984a",
+    "v6/arith_v6_ext_256_512d_sealed.jsonl": "31f0fa66e9766a1a3191ace83bfadfcafb559099c94d6488e05f75a68bceebd5",
+    "v6/mquake_v6_catB_2hop_full240.jsonl": "62b4701cfed5059747b04f58278cefd040e828d91c939e52c82489bf8ababa03",
+    "v6/mquake_v6_catB_3hop_disjoint.jsonl": "035ea6daa19b2181328b7e3935c1d7447301b92af77dbecc1573277f20d8eb64",
+    "v5/cf_train.jsonl": "d3d3d842bec64db3f1f40de0653d51c291a43869e355776529b73c32c94336c1",
+    "v5/cf_dev_500.jsonl": "b5377212cba14460df7f8be322897dc07b3b2bc92f86857d3752fd7c264eea0f",
+    "v5/cf_test_500_sealed.jsonl": "625e968ed174d74bd9ff98a2015a6a8991ea0a6e6014d251330b9d3a883943ed",
+    "v5/chomsky_test_4000_sealed.jsonl": "e477bf585277bf43d6d6f873907130fde8f4d2fc334903c9404afd8d8a82fcec",
+    "v5/arith_test_500_sealed.jsonl": "6cbf88c92381a0b820d88d6bcf4c21e806b0b0e9df9c6f7169d82fbe812c82b1"
+  }
+}

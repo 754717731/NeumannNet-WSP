@@ -1,0 +1,3332 @@
+{
+  "schema": "neumann_v6_all3_probes_v1",
+  "gpu": "NVIDIA L4",
+  "model_id": "Qwen/Qwen3-4B",
+  "w0_sha256": "91e6502c7b75f2011e35650e5c275b3b3be9743edae1acf8e295d64007760f57",
+  "v54_seed0_ckpt_loaded": true,
+  "started_at_utc": "2026-12-29T09:08:10Z",
+  "probe1_dyadic_scan": {
+    "core_chomsky": {
+      "PARITY": {
+        "L_256": {
+          "linear_v5_T300": {
+            "max_abs_w": 2.5,
+            "fp32": {
+              "acc": 1.0,
+              "steps": 300,
+              "batch_ms": 481.41,
+              "ms_per_seq": 15.044
+            },
+            "native_bf16": {
+              "acc": 1.0,
+              "steps": 300,
+              "batch_ms": 294.55,
+              "ms_per_seq": 9.205
+            },
+            "w8a8": {
+              "acc": 1.0,
+              "steps": 300,
+              "batch_ms": 928.58,
+              "ms_per_seq": 29.018
+            }
+          },
+          "dyadic_v6_logT": {
+            "max_abs_w": 2.75,
+            "fp32": {
+              "acc": 1.0,
+              "steps": 10,
+              "batch_ms": 14.58,
+              "ms_per_seq": 0.456
+            },
+            "native_bf16": {
+              "acc": 1.0,
+              "steps": 10,
+              "batch_ms": 8.18,
+              "ms_per_seq": 0.256
+            },
+            "w8a8": {
+              "acc": 1.0,
+              "steps": 10,
+              "batch_ms": 30.61,
+              "ms_per_seq": 0.957
+            }
+          }
+        },
+        "L_512": {
+          "linear_v5_T300": {
+            "max_abs_w": 2.5,
+            "fp32": {
+              "acc": 0.625,
+              "steps": 300,
+              "batch_ms": 1018.33,
+              "ms_per_seq": 31.823
+            },
+            "native_bf16": {
+              "acc": 0.625,
+              "steps": 300,
+              "batch_ms": 400.93,
+              "ms_per_seq": 12.529
+            },
+            "w8a8": {
+              "acc": 0.625,
+              "steps": 300,
+              "batch_ms": 2439.56,
+              "ms_per_seq": 76.236
+            }
+          },
+          "dyadic_v6_logT": {
+            "max_abs_w": 2.75,
+            "fp32": {
+              "acc": 1.0,
+              "steps": 11,
+              "batch_ms": 35.61,
+              "ms_per_seq": 1.113
+            },
+            "native_bf16": {
+              "acc": 1.0,
+              "steps": 11,
+              "batch_ms": 14.07,
+              "ms_per_seq": 0.44
+            },
+            "w8a8": {
+              "acc": 1.0,
+              "steps": 11,
+              "batch_ms": 96.42,
+              "ms_per_seq": 3.013
+            }
+          }
+        },
+        "L_1024": {
+          "linear_v5_T300": {
+            "max_abs_w": 2.5,
+            "fp32": {
+              "acc": 0.625,
+              "steps": 300,
+              "batch_ms": 2300.65,
+              "ms_per_seq": 71.895
+            },
+            "native_bf16": {
+              "acc": 0.625,
+              "steps": 300,
+              "batch_ms": 918.28,
+              "ms_per_seq": 28.696
+            },
+            "w8a8": {
+              "acc": 0.625,
+              "steps": 300,
+              "batch_ms": 5643.04,
+              "ms_per_seq": 176.345
+            }
+          },
+          "dyadic_v6_logT": {
+            "max_abs_w": 2.75,
+            "fp32": {
+              "acc": 1.0,
+              "steps": 12,
+              "batch_ms": 90.05,
+              "ms_per_seq": 2.814
+            },
+            "native_bf16": {
+              "acc": 1.0,
+              "steps": 12,
+              "batch_ms": 38.11,
+              "ms_per_seq": 1.191
+            },
+            "w8a8": {
+              "acc": 1.0,
+              "steps": 12,
+              "batch_ms": 235.6,
+              "ms_per_seq": 7.362
+            }
+          }
+        },
+        "L_2048": {
+          "linear_v5_T300": {
+            "max_abs_w": 2.5,
+            "fp32": {
+              "acc": 0.4688,
+              "steps": 300,
+              "batch_ms": 4820.4,
+              "ms_per_seq": 150.637
+            },
+            "native_bf16": {
+              "acc": 0.4688,
+              "steps": 300,
+              "batch_ms": 2183.0,
+              "ms_per_seq": 68.219
+            },
+            "w8a8": {
+              "acc": 0.4688,
+              "steps": 300,
+              "batch_ms": 12865.37,
+              "ms_per_seq": 402.043
+            }
+          },
+          "dyadic_v6_logT": {
+            "max_abs_w": 2.75,
+            "fp32": {
+              "acc": 1.0,
+              "steps": 13,
+              "batch_ms": 209.14,
+              "ms_per_seq": 6.536
+            },
+            "native_bf16": {
+              "acc": 1.0,
+              "steps": 13,
+              "batch_ms": 96.02,
+              "ms_per_seq": 3.001
+            },
+            "w8a8": {
+              "acc": 1.0,
+              "steps": 13,
+              "batch_ms": 577.87,
+              "ms_per_seq": 18.058
+            }
+          }
+        }
+      },
+      "EVEN_PAIRS": {
+        "L_256": {
+          "linear_v5_T300": {
+            "max_abs_w": 2.5,
+            "fp32": {
+              "acc": 1.0,
+              "steps": 300,
+              "batch_ms": 489.06,
+              "ms_per_seq": 15.283
+            },
+            "native_bf16": {
+              "acc": 1.0,
+              "steps": 300,
+              "batch_ms": 297.63,
+              "ms_per_seq": 9.301
+            },
+            "w8a8": {
+              "acc": 1.0,
+              "steps": 300,
+              "batch_ms": 935.42,
+              "ms_per_seq": 29.232
+            }
+          },
+          "dyadic_v6_logT": {
+            "max_abs_w": 3.5,
+            "fp32": {
+              "acc": 1.0,
+              "steps": 10,
+              "batch_ms": 14.63,
+              "ms_per_seq": 0.457
+            },
+            "native_bf16": {
+              "acc": 1.0,
+              "steps": 10,
+              "batch_ms": 8.36,
+              "ms_per_seq": 0.261
+            },
+            "w8a8": {
+              "acc": 1.0,
+              "steps": 10,
+              "batch_ms": 30.57,
+              "ms_per_seq": 0.955
+            }
+          }
+        },
+        "L_512": {
+          "linear_v5_T300": {
+            "max_abs_w": 2.5,
+            "fp32": {
+              "acc": 0.375,
+              "steps": 300,
+              "batch_ms": 1033.43,
+              "ms_per_seq": 32.295
+            },
+            "native_bf16": {
+              "acc": 0.375,
+              "steps": 300,
+              "batch_ms": 399.16,
+              "ms_per_seq": 12.474
+            },
+            "w8a8": {
+              "acc": 0.375,
+              "steps": 300,
+              "batch_ms": 2446.63,
+              "ms_per_seq": 76.457
+            }
+          },
+          "dyadic_v6_logT": {
+            "max_abs_w": 3.5,
+            "fp32": {
+              "acc": 1.0,
+              "steps": 11,
+              "batch_ms": 35.32,
+              "ms_per_seq": 1.104
+            },
+            "native_bf16": {
+              "acc": 1.0,
+              "steps": 11,
+              "batch_ms": 13.3,
+              "ms_per_seq": 0.416
+            },
+            "w8a8": {
+              "acc": 1.0,
+              "steps": 11,
+              "batch_ms": 96.08,
+              "ms_per_seq": 3.003
+            }
+          }
+        },
+        "L_1024": {
+          "linear_v5_T300": {
+            "max_abs_w": 2.5,
+            "fp32": {
+              "acc": 0.5625,
+              "steps": 300,
+              "batch_ms": 2308.26,
+              "ms_per_seq": 72.133
+            },
+            "native_bf16": {
+              "acc": 0.5625,
+              "steps": 300,
+              "batch_ms": 931.17,
+              "ms_per_seq": 29.099
+            },
+            "w8a8": {
+              "acc": 0.5625,
+              "steps": 300,
+              "batch_ms": 5646.23,
+              "ms_per_seq": 176.445
+            }
+          },
+          "dyadic_v6_logT": {
+            "max_abs_w": 3.5,
+            "fp32": {
+              "acc": 1.0,
+              "steps": 12,
+              "batch_ms": 90.78,
+              "ms_per_seq": 2.837
+            },
+            "native_bf16": {
+              "acc": 1.0,
+              "steps": 12,
+              "batch_ms": 38.01,
+              "ms_per_seq": 1.188
+            },
+            "w8a8": {
+              "acc": 1.0,
+              "steps": 12,
+              "batch_ms": 236.29,
+              "ms_per_seq": 7.384
+            }
+          }
+        },
+        "L_2048": {
+          "linear_v5_T300": {
+            "max_abs_w": 2.5,
+            "fp32": {
+              "acc": 0.5625,
+              "steps": 300,
+              "batch_ms": 4842.97,
+              "ms_per_seq": 151.343
+            },
+            "native_bf16": {
+              "acc": 0.5625,
+              "steps": 300,
+              "batch_ms": 2175.7,
+              "ms_per_seq": 67.991
+            },
+            "w8a8": {
+              "acc": 0.5625,
+              "steps": 300,
+              "batch_ms": 12874.39,
+              "ms_per_seq": 402.325
+            }
+          },
+          "dyadic_v6_logT": {
+            "max_abs_w": 3.5,
+            "fp32": {
+              "acc": 1.0,
+              "steps": 13,
+              "batch_ms": 211.12,
+              "ms_per_seq": 6.597
+            },
+            "native_bf16": {
+              "acc": 1.0,
+              "steps": 13,
+              "batch_ms": 95.8,
+              "ms_per_seq": 2.994
+            },
+            "w8a8": {
+              "acc": 1.0,
+              "steps": 13,
+              "batch_ms": 576.89,
+              "ms_per_seq": 18.028
+            }
+          }
+        }
+      },
+      "CYCLE_NAV_5": {
+        "L_256": {
+          "linear_v5_T300": {
+            "max_abs_w": 2.5,
+            "fp32": {
+              "acc": 1.0,
+              "steps": 300,
+              "batch_ms": 489.33,
+              "ms_per_seq": 15.291
+            },
+            "native_bf16": {
+              "acc": 1.0,
+              "steps": 300,
+              "batch_ms": 293.3,
+              "ms_per_seq": 9.166
+            },
+            "w8a8": {
+              "acc": 1.0,
+              "steps": 300,
+              "batch_ms": 933.05,
+              "ms_per_seq": 29.158
+            }
+          },
+          "dyadic_v6_logT": {
+            "max_abs_w": 2.75,
+            "fp32": {
+              "acc": 1.0,
+              "steps": 10,
+              "batch_ms": 14.56,
+              "ms_per_seq": 0.455
+            },
+            "native_bf16": {
+              "acc": 1.0,
+              "steps": 10,
+              "batch_ms": 8.3,
+              "ms_per_seq": 0.259
+            },
+            "w8a8": {
+              "acc": 1.0,
+              "steps": 10,
+              "batch_ms": 30.39,
+              "ms_per_seq": 0.95
+            }
+          }
+        },
+        "L_512": {
+          "linear_v5_T300": {
+            "max_abs_w": 2.5,
+            "fp32": {
+              "acc": 0.1875,
+              "steps": 300,
+              "batch_ms": 1038.23,
+              "ms_per_seq": 32.445
+            },
+            "native_bf16": {
+              "acc": 0.1875,
+              "steps": 300,
+              "batch_ms": 402.41,
+              "ms_per_seq": 12.575
+            },
+            "w8a8": {
+              "acc": 0.1875,
+              "steps": 300,
+              "batch_ms": 2460.15,
+              "ms_per_seq": 76.88
+            }
+          },
+          "dyadic_v6_logT": {
+            "max_abs_w": 2.75,
+            "fp32": {
+              "acc": 1.0,
+              "steps": 11,
+              "batch_ms": 35.49,
+              "ms_per_seq": 1.109
+            },
+            "native_bf16": {
+              "acc": 1.0,
+              "steps": 11,
+              "batch_ms": 13.44,
+              "ms_per_seq": 0.42
+            },
+            "w8a8": {
+              "acc": 1.0,
+              "steps": 11,
+              "batch_ms": 96.58,
+              "ms_per_seq": 3.018
+            }
+          }
+        },
+        "L_1024": {
+          "linear_v5_T300": {
+            "max_abs_w": 2.5,
+            "fp32": {
+              "acc": 0.1875,
+              "steps": 300,
+              "batch_ms": 2329.38,
+              "ms_per_seq": 72.793
+            },
+            "native_bf16": {
+              "acc": 0.1875,
+              "steps": 300,
+              "batch_ms": 936.4,
+              "ms_per_seq": 29.262
+            },
+            "w8a8": {
+              "acc": 0.1875,
+              "steps": 300,
+              "batch_ms": 5648.51,
+              "ms_per_seq": 176.516
+            }
+          },
+          "dyadic_v6_logT": {
+            "max_abs_w": 2.75,
+            "fp32": {
+              "acc": 1.0,
+              "steps": 12,
+              "batch_ms": 90.41,
+              "ms_per_seq": 2.825
+            },
+            "native_bf16": {
+              "acc": 1.0,
+              "steps": 12,
+              "batch_ms": 37.73,
+              "ms_per_seq": 1.179
+            },
+            "w8a8": {
+              "acc": 1.0,
+              "steps": 12,
+              "batch_ms": 235.87,
+              "ms_per_seq": 7.371
+            }
+          }
+        },
+        "L_2048": {
+          "linear_v5_T300": {
+            "max_abs_w": 2.5,
+            "fp32": {
+              "acc": 0.25,
+              "steps": 300,
+              "batch_ms": 4869.04,
+              "ms_per_seq": 152.158
+            },
+            "native_bf16": {
+              "acc": 0.25,
+              "steps": 300,
+              "batch_ms": 2195.51,
+              "ms_per_seq": 68.61
+            },
+            "w8a8": {
+              "acc": 0.25,
+              "steps": 300,
+              "batch_ms": 12874.25,
+              "ms_per_seq": 402.32
+            }
+          },
+          "dyadic_v6_logT": {
+            "max_abs_w": 2.75,
+            "fp32": {
+              "acc": 1.0,
+              "steps": 13,
+              "batch_ms": 212.29,
+              "ms_per_seq": 6.634
+            },
+            "native_bf16": {
+              "acc": 1.0,
+              "steps": 13,
+              "batch_ms": 95.74,
+              "ms_per_seq": 2.992
+            },
+            "w8a8": {
+              "acc": 1.0,
+              "steps": 13,
+              "batch_ms": 577.43,
+              "ms_per_seq": 18.045
+            }
+          }
+        }
+      },
+      "MOD_ARITH_5": {
+        "L_256": {
+          "linear_v5_T300": {
+            "max_abs_w": 3.5,
+            "fp32": {
+              "acc": 1.0,
+              "steps": 300,
+              "batch_ms": 491.88,
+              "ms_per_seq": 15.371
+            },
+            "native_bf16": {
+              "acc": 1.0,
+              "steps": 300,
+              "batch_ms": 294.01,
+              "ms_per_seq": 9.188
+            },
+            "w8a8": {
+              "acc": 1.0,
+              "steps": 300,
+              "batch_ms": 931.2,
+              "ms_per_seq": 29.1
+            }
+          },
+          "dyadic_v6_logT": {
+            "max_abs_w": 2.75,
+            "fp32": {
+              "acc": 1.0,
+              "steps": 10,
+              "batch_ms": 14.01,
+              "ms_per_seq": 0.438
+            },
+            "native_bf16": {
+              "acc": 1.0,
+              "steps": 10,
+              "batch_ms": 8.19,
+              "ms_per_seq": 0.256
+            },
+            "w8a8": {
+              "acc": 1.0,
+              "steps": 10,
+              "batch_ms": 30.11,
+              "ms_per_seq": 0.941
+            }
+          }
+        },
+        "L_512": {
+          "linear_v5_T300": {
+            "max_abs_w": 3.5,
+            "fp32": {
+              "acc": 0.1875,
+              "steps": 300,
+              "batch_ms": 1040.91,
+              "ms_per_seq": 32.529
+            },
+            "native_bf16": {
+              "acc": 0.1875,
+              "steps": 300,
+              "batch_ms": 404.47,
+              "ms_per_seq": 12.64
+            },
+            "w8a8": {
+              "acc": 0.1875,
+              "steps": 300,
+              "batch_ms": 2458.27,
+              "ms_per_seq": 76.821
+            }
+          },
+          "dyadic_v6_logT": {
+            "max_abs_w": 2.75,
+            "fp32": {
+              "acc": 1.0,
+              "steps": 11,
+              "batch_ms": 35.12,
+              "ms_per_seq": 1.097
+            },
+            "native_bf16": {
+              "acc": 1.0,
+              "steps": 11,
+              "batch_ms": 13.32,
+              "ms_per_seq": 0.416
+            },
+            "w8a8": {
+              "acc": 1.0,
+              "steps": 11,
+              "batch_ms": 95.6,
+              "ms_per_seq": 2.988
+            }
+          }
+        },
+        "L_1024": {
+          "linear_v5_T300": {
+            "max_abs_w": 3.5,
+            "fp32": {
+              "acc": 0.25,
+              "steps": 300,
+              "batch_ms": 2332.86,
+              "ms_per_seq": 72.902
+            },
+            "native_bf16": {
+              "acc": 0.25,
+              "steps": 300,
+              "batch_ms": 938.7,
+              "ms_per_seq": 29.334
+            },
+            "w8a8": {
+              "acc": 0.25,
+              "steps": 300,
+              "batch_ms": 5662.82,
+              "ms_per_seq": 176.963
+            }
+          },
+          "dyadic_v6_logT": {
+            "max_abs_w": 2.75,
+            "fp32": {
+              "acc": 1.0,
+              "steps": 12,
+              "batch_ms": 89.22,
+              "ms_per_seq": 2.788
+            },
+            "native_bf16": {
+              "acc": 1.0,
+              "steps": 12,
+              "batch_ms": 36.91,
+              "ms_per_seq": 1.153
+            },
+            "w8a8": {
+              "acc": 1.0,
+              "steps": 12,
+              "batch_ms": 232.93,
+              "ms_per_seq": 7.279
+            }
+          }
+        },
+        "L_2048": {
+          "linear_v5_T300": {
+            "max_abs_w": 3.5,
+            "fp32": {
+              "acc": 0.0938,
+              "steps": 300,
+              "batch_ms": 4884.87,
+              "ms_per_seq": 152.652
+            },
+            "native_bf16": {
+              "acc": 0.0938,
+              "steps": 300,
+              "batch_ms": 2188.71,
+              "ms_per_seq": 68.397
+            },
+            "w8a8": {
+              "acc": 0.0938,
+              "steps": 300,
+              "batch_ms": 12893.22,
+              "ms_per_seq": 402.913
+            }
+          },
+          "dyadic_v6_logT": {
+            "max_abs_w": 2.75,
+            "fp32": {
+              "acc": 1.0,
+              "steps": 13,
+              "batch_ms": 208.22,
+              "ms_per_seq": 6.507
+            },
+            "native_bf16": {
+              "acc": 1.0,
+              "steps": 13,
+              "batch_ms": 93.63,
+              "ms_per_seq": 2.926
+            },
+            "w8a8": {
+              "acc": 1.0,
+              "steps": 13,
+              "batch_ms": 571.55,
+              "ms_per_seq": 17.861
+            }
+          }
+        }
+      }
+    },
+    "core_arith": {
+      "128_digits": {
+        "ripple_v5_T300": {
+          "max_abs_w": 3.7,
+          "native_bf16": {
+            "exact_acc": 1.0,
+            "steps": 300,
+            "ms_per_seq": 17.7
+          },
+          "w8a8": {
+            "exact_acc": 1.0,
+            "steps": 300,
+            "ms_per_seq": 48.91
+          }
+        },
+        "kogge_stone_v6_logN": {
+          "max_abs_w": 3.7,
+          "native_bf16": {
+            "exact_acc": 1.0,
+            "steps": 10,
+            "ms_per_seq": 0.496
+          },
+          "w8a8": {
+            "exact_acc": 1.0,
+            "steps": 10,
+            "ms_per_seq": 1.521
+          }
+        }
+      },
+      "512_digits": {
+        "ripple_v5_T300": {
+          "max_abs_w": 3.7,
+          "native_bf16": {
+            "exact_acc": 1.0,
+            "steps": 300,
+            "ms_per_seq": 18.437
+          },
+          "w8a8": {
+            "exact_acc": 1.0,
+            "steps": 300,
+            "ms_per_seq": 58.546
+          }
+        },
+        "kogge_stone_v6_logN": {
+          "max_abs_w": 3.7,
+          "native_bf16": {
+            "exact_acc": 1.0,
+            "steps": 12,
+            "ms_per_seq": 0.634
+          },
+          "w8a8": {
+            "exact_acc": 1.0,
+            "steps": 12,
+            "ms_per_seq": 2.251
+          }
+        }
+      },
+      "1024_digits": {
+        "ripple_v5_T300": {
+          "max_abs_w": 3.7,
+          "native_bf16": {
+            "exact_acc": 1.0,
+            "steps": 300,
+            "ms_per_seq": 25.74
+          },
+          "w8a8": {
+            "exact_acc": 1.0,
+            "steps": 300,
+            "ms_per_seq": 154.015
+          }
+        },
+        "kogge_stone_v6_logN": {
+          "max_abs_w": 3.7,
+          "native_bf16": {
+            "exact_acc": 1.0,
+            "steps": 13,
+            "ms_per_seq": 0.976
+          },
+          "w8a8": {
+            "exact_acc": 1.0,
+            "steps": 13,
+            "ms_per_seq": 6.972
+          }
+        }
+      }
+    },
+    "trajectory_litmus_L256": {
+      "linear_v5_T300": {
+        "step_1": 0.1875,
+        "step_2": 0.1875,
+        "step_3": 0.1875,
+        "step_5": 0.1875,
+        "step_9": 0.1875,
+        "step_10": 0.1875,
+        "step_11": 0.1875,
+        "step_16": 0.1875,
+        "step_32": 0.1875,
+        "step_64": 0.1875,
+        "step_128": 0.1875,
+        "step_255": 0.1875,
+        "step_256": 1.0,
+        "step_300": 1.0
+      },
+      "dyadic_v6_logT": {
+        "step_1": 0.1875,
+        "step_2": 0.125,
+        "step_3": 0.3125,
+        "step_4": 0.1875,
+        "step_5": 0.0625,
+        "step_6": 0.1875,
+        "step_7": 0.3125,
+        "step_8": 0.1875,
+        "step_9": 1.0,
+        "step_10": 1.0
+      }
+    },
+    "causality_and_batch_gates": {
+      "fp32": {
+        "n_pairs": 100,
+        "suffix_len_causality_max_diff": 0.0,
+        "batch_indep_max_diff": 0.0
+      },
+      "native_bf16": {
+        "n_pairs": 100,
+        "suffix_len_causality_max_diff": 0.0,
+        "batch_indep_max_diff": 0.0
+      },
+      "w8a8": {
+        "n_pairs": 100,
+        "suffix_len_causality_max_diff": 0.0,
+        "batch_indep_max_diff": 0.0
+      }
+    },
+    "live_qwen4b_e2e": {
+      "L_256": {
+        "PARITY": {
+          "linear_v5_T300_native_bf16": {
+            "acc": 1.0,
+            "hits": "24/24",
+            "ms_per_seq": 96.68
+          },
+          "linear_v5_T300_w8a8": {
+            "acc": 1.0,
+            "hits": "24/24",
+            "ms_per_seq": 150.43
+          },
+          "dyadic_v6_logT_native_bf16": {
+            "acc": 1.0,
+            "hits": "24/24",
+            "ms_per_seq": 51.8
+          },
+          "dyadic_v6_logT_w8a8": {
+            "acc": 1.0,
+            "hits": "24/24",
+            "ms_per_seq": 56.29
+          }
+        },
+        "CYCLE_NAV_5": {
+          "linear_v5_T300_native_bf16": {
+            "acc": 1.0,
+            "hits": "24/24",
+            "ms_per_seq": 85.52
+          },
+          "linear_v5_T300_w8a8": {
+            "acc": 1.0,
+            "hits": "24/24",
+            "ms_per_seq": 149.45
+          },
+          "dyadic_v6_logT_native_bf16": {
+            "acc": 1.0,
+            "hits": "24/24",
+            "ms_per_seq": 51.99
+          },
+          "dyadic_v6_logT_w8a8": {
+            "acc": 1.0,
+            "hits": "24/24",
+            "ms_per_seq": 56.46
+          }
+        },
+        "MOD_ARITH_5": {
+          "linear_v5_T300_native_bf16": {
+            "acc": 1.0,
+            "hits": "24/24",
+            "ms_per_seq": 85.6
+          },
+          "linear_v5_T300_w8a8": {
+            "acc": 1.0,
+            "hits": "24/24",
+            "ms_per_seq": 151.34
+          },
+          "dyadic_v6_logT_native_bf16": {
+            "acc": 1.0,
+            "hits": "24/24",
+            "ms_per_seq": 51.64
+          },
+          "dyadic_v6_logT_w8a8": {
+            "acc": 1.0,
+            "hits": "24/24",
+            "ms_per_seq": 55.85
+          }
+        }
+      },
+      "L_512": {
+        "PARITY": {
+          "linear_v5_T300_native_bf16": {
+            "acc": 0.0,
+            "hits": "0/24",
+            "ms_per_seq": 145.67
+          },
+          "linear_v5_T300_w8a8": {
+            "acc": 0.0,
+            "hits": "0/24",
+            "ms_per_seq": 215.96
+          },
+          "dyadic_v6_logT_native_bf16": {
+            "acc": 1.0,
+            "hits": "24/24",
+            "ms_per_seq": 113.41
+          },
+          "dyadic_v6_logT_w8a8": {
+            "acc": 1.0,
+            "hits": "24/24",
+            "ms_per_seq": 119.21
+          }
+        },
+        "CYCLE_NAV_5": {
+          "linear_v5_T300_native_bf16": {
+            "acc": 0.0,
+            "hits": "0/24",
+            "ms_per_seq": 145.5
+          },
+          "linear_v5_T300_w8a8": {
+            "acc": 0.0,
+            "hits": "0/24",
+            "ms_per_seq": 215.47
+          },
+          "dyadic_v6_logT_native_bf16": {
+            "acc": 1.0,
+            "hits": "24/24",
+            "ms_per_seq": 113.69
+          },
+          "dyadic_v6_logT_w8a8": {
+            "acc": 1.0,
+            "hits": "24/24",
+            "ms_per_seq": 119.26
+          }
+        },
+        "MOD_ARITH_5": {
+          "linear_v5_T300_native_bf16": {
+            "acc": 0.0,
+            "hits": "0/24",
+            "ms_per_seq": 146.44
+          },
+          "linear_v5_T300_w8a8": {
+            "acc": 0.0,
+            "hits": "0/24",
+            "ms_per_seq": 215.73
+          },
+          "dyadic_v6_logT_native_bf16": {
+            "acc": 1.0,
+            "hits": "24/24",
+            "ms_per_seq": 113.5
+          },
+          "dyadic_v6_logT_w8a8": {
+            "acc": 1.0,
+            "hits": "24/24",
+            "ms_per_seq": 119.4
+          }
+        }
+      },
+      "L_1024": {
+        "PARITY": {
+          "linear_v5_T300_native_bf16": {
+            "acc": 0.0,
+            "hits": "0/24",
+            "ms_per_seq": 269.54
+          },
+          "linear_v5_T300_w8a8": {
+            "acc": 0.0,
+            "hits": "0/24",
+            "ms_per_seq": 360.35
+          },
+          "dyadic_v6_logT_native_bf16": {
+            "acc": 1.0,
+            "hits": "24/24",
+            "ms_per_seq": 238.12
+          },
+          "dyadic_v6_logT_w8a8": {
+            "acc": 1.0,
+            "hits": "24/24",
+            "ms_per_seq": 247.01
+          }
+        },
+        "CYCLE_NAV_5": {
+          "linear_v5_T300_native_bf16": {
+            "acc": 0.0,
+            "hits": "0/24",
+            "ms_per_seq": 270.66
+          },
+          "linear_v5_T300_w8a8": {
+            "acc": 0.0,
+            "hits": "0/24",
+            "ms_per_seq": 360.65
+          },
+          "dyadic_v6_logT_native_bf16": {
+            "acc": 1.0,
+            "hits": "24/24",
+            "ms_per_seq": 239.16
+          },
+          "dyadic_v6_logT_w8a8": {
+            "acc": 1.0,
+            "hits": "24/24",
+            "ms_per_seq": 248.49
+          }
+        },
+        "MOD_ARITH_5": {
+          "linear_v5_T300_native_bf16": {
+            "acc": 0.0,
+            "hits": "0/24",
+            "ms_per_seq": 272.38
+          },
+          "linear_v5_T300_w8a8": {
+            "acc": 0.0,
+            "hits": "0/24",
+            "ms_per_seq": 361.38
+          },
+          "dyadic_v6_logT_native_bf16": {
+            "acc": 1.0,
+            "hits": "24/24",
+            "ms_per_seq": 238.63
+          },
+          "dyadic_v6_logT_w8a8": {
+            "acc": 1.0,
+            "hits": "24/24",
+            "ms_per_seq": 247.99
+          }
+        }
+      }
+    },
+    "elapsed_sec": 347.5
+  },
+  "updated_at_utc": "2026-12-29T09:42:19Z",
+  "probe2_hadamard_mar": {
+    "canon_table_meta": {
+      "vocab_size": 151936,
+      "canonicalized_tokens": 17216
+    },
+    "by_variant": {
+      "add_v5": {
+        "M_500": {
+          "compile_geometry": {
+            "n_edits": 500,
+            "n_rows": 995,
+            "row_overhead_ratio": 1.99,
+            "max_hamming_thresh": 9,
+            "all_min_hamming": 13,
+            "cross_subj_min_hamming": 57,
+            "pairs_violating_unique_2k": 42,
+            "cross_pairs_violating_unique_2k": 0,
+            "satisfies_strict_m4_2k": false,
+            "compile_ms": 0.607
+          },
+          "by_mode": {
+            "native_bf16": {
+              "ES": 0.892,
+              "ES_slot_hit_rate": 0.868,
+              "PS": 0.87,
+              "PS_slot_hit_rate": 0.83,
+              "NS": 0.83,
+              "NS_slot_false_hit_rate": 0.001,
+              "S": 0.8632
+            },
+            "w8a8": {
+              "ES": 0.89,
+              "ES_slot_hit_rate": 0.868,
+              "PS": 0.875,
+              "PS_slot_hit_rate": 0.834,
+              "NS": 0.829,
+              "NS_slot_false_hit_rate": 0.001,
+              "S": 0.8639
+            }
+          }
+        },
+        "M_1000": {
+          "compile_geometry": {
+            "n_edits": 1000,
+            "n_rows": 1988,
+            "row_overhead_ratio": 1.988,
+            "max_hamming_thresh": 9,
+            "all_min_hamming": 13,
+            "cross_subj_min_hamming": 41,
+            "pairs_violating_unique_2k": 78,
+            "cross_pairs_violating_unique_2k": 0,
+            "satisfies_strict_m4_2k": false,
+            "compile_ms": 0.491
+          },
+          "by_mode": {
+            "native_bf16": {
+              "ES": 0.892,
+              "ES_slot_hit_rate": 0.868,
+              "PS": 0.87,
+              "PS_slot_hit_rate": 0.83,
+              "NS": 0.829,
+              "NS_slot_false_hit_rate": 0.003,
+              "S": 0.8629
+            },
+            "w8a8": {
+              "ES": 0.89,
+              "ES_slot_hit_rate": 0.868,
+              "PS": 0.875,
+              "PS_slot_hit_rate": 0.834,
+              "NS": 0.828,
+              "NS_slot_false_hit_rate": 0.003,
+              "S": 0.8635
+            }
+          }
+        },
+        "M_2000": {
+          "compile_geometry": {
+            "n_edits": 2000,
+            "n_rows": 3978,
+            "row_overhead_ratio": 1.989,
+            "max_hamming_thresh": 9,
+            "all_min_hamming": 13,
+            "cross_subj_min_hamming": 21,
+            "pairs_violating_unique_2k": 158,
+            "cross_pairs_violating_unique_2k": 0,
+            "satisfies_strict_m4_2k": false,
+            "compile_ms": 0.511
+          },
+          "by_mode": {
+            "native_bf16": {
+              "ES": 0.892,
+              "ES_slot_hit_rate": 0.868,
+              "PS": 0.87,
+              "PS_slot_hit_rate": 0.83,
+              "NS": 0.829,
+              "NS_slot_false_hit_rate": 0.004,
+              "S": 0.8629
+            },
+            "w8a8": {
+              "ES": 0.89,
+              "ES_slot_hit_rate": 0.868,
+              "PS": 0.875,
+              "PS_slot_hit_rate": 0.834,
+              "NS": 0.828,
+              "NS_slot_false_hit_rate": 0.004,
+              "S": 0.8635
+            }
+          }
+        }
+      },
+      "canon_bind_v6": {
+        "M_500": {
+          "compile_geometry": {
+            "n_edits": 500,
+            "n_rows": 682,
+            "row_overhead_ratio": 1.364,
+            "max_hamming_thresh": 16,
+            "all_min_hamming": 92,
+            "cross_subj_min_hamming": 92,
+            "pairs_violating_unique_2k": 0,
+            "cross_pairs_violating_unique_2k": 0,
+            "satisfies_strict_m4_2k": true,
+            "compile_ms": 0.552
+          },
+          "by_mode": {
+            "native_bf16": {
+              "ES": 0.892,
+              "ES_slot_hit_rate": 0.868,
+              "PS": 0.87,
+              "PS_slot_hit_rate": 0.83,
+              "NS": 0.83,
+              "NS_slot_false_hit_rate": 0.001,
+              "S": 0.8632
+            },
+            "w8a8": {
+              "ES": 0.89,
+              "ES_slot_hit_rate": 0.868,
+              "PS": 0.875,
+              "PS_slot_hit_rate": 0.834,
+              "NS": 0.829,
+              "NS_slot_false_hit_rate": 0.001,
+              "S": 0.8639
+            }
+          }
+        },
+        "M_1000": {
+          "compile_geometry": {
+            "n_edits": 1000,
+            "n_rows": 1369,
+            "row_overhead_ratio": 1.369,
+            "max_hamming_thresh": 16,
+            "all_min_hamming": 91,
+            "cross_subj_min_hamming": 91,
+            "pairs_violating_unique_2k": 0,
+            "cross_pairs_violating_unique_2k": 0,
+            "satisfies_strict_m4_2k": true,
+            "compile_ms": 0.542
+          },
+          "by_mode": {
+            "native_bf16": {
+              "ES": 0.892,
+              "ES_slot_hit_rate": 0.868,
+              "PS": 0.87,
+              "PS_slot_hit_rate": 0.83,
+              "NS": 0.829,
+              "NS_slot_false_hit_rate": 0.003,
+              "S": 0.8629
+            },
+            "w8a8": {
+              "ES": 0.89,
+              "ES_slot_hit_rate": 0.868,
+              "PS": 0.875,
+              "PS_slot_hit_rate": 0.834,
+              "NS": 0.828,
+              "NS_slot_false_hit_rate": 0.003,
+              "S": 0.8635
+            }
+          }
+        },
+        "M_2000": {
+          "compile_geometry": {
+            "n_edits": 2000,
+            "n_rows": 2739,
+            "row_overhead_ratio": 1.369,
+            "max_hamming_thresh": 16,
+            "all_min_hamming": 52,
+            "cross_subj_min_hamming": 52,
+            "pairs_violating_unique_2k": 0,
+            "cross_pairs_violating_unique_2k": 0,
+            "satisfies_strict_m4_2k": true,
+            "compile_ms": 0.495
+          },
+          "by_mode": {
+            "native_bf16": {
+              "ES": 0.892,
+              "ES_slot_hit_rate": 0.868,
+              "PS": 0.87,
+              "PS_slot_hit_rate": 0.83,
+              "NS": 0.829,
+              "NS_slot_false_hit_rate": 0.004,
+              "S": 0.8629
+            },
+            "w8a8": {
+              "ES": 0.89,
+              "ES_slot_hit_rate": 0.868,
+              "PS": 0.875,
+              "PS_slot_hit_rate": 0.834,
+              "NS": 0.828,
+              "NS_slot_false_hit_rate": 0.004,
+              "S": 0.8635
+            }
+          }
+        }
+      }
+    },
+    "elapsed_sec": 285.1
+  },
+  "probe3_latent_writeback": {
+    "rank_r": 256,
+    "layers_swept": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28
+    ],
+    "svd_variance_captured": {
+      "L4": 0.9657,
+      "L8": 0.9661,
+      "L12": 0.9794,
+      "L16": 0.9867,
+      "L20": 0.9892,
+      "L24": 0.9873,
+      "L28": 0.9823
+    },
+    "mquake_catB_filter": {
+      "total_catB_candidates": 240,
+      "hop2_known_by_qwen": 45,
+      "verified_probe_cases": 40,
+      "base_hits_orig_ans": 10,
+      "base_hits_new_ans": 0
+    },
+    "by_layer": {
+      "L4": {
+        "cf_single_hop_n80": {
+          "subj_pos__additive": {
+            "ES": 0.4507,
+            "top1": 0.0423,
+            "max_ortho_complement_diff": 0.0
+          },
+          "subj_pos__oslw_r256_fp": {
+            "ES": 0.5352,
+            "top1": 0.0563,
+            "max_ortho_complement_diff": 1.05e-05
+          },
+          "subj_pos__oslw_r256_w8": {
+            "ES": 0.5352,
+            "top1": 0.0563,
+            "max_ortho_complement_diff": 1.05e-05
+          },
+          "subj_pos__full_replace_ceiling": {
+            "ES": 0.9155,
+            "top1": 0.1127,
+            "max_ortho_complement_diff": 0.0
+          },
+          "last_pos__additive": {
+            "ES": 0.7606,
+            "top1": 0.0,
+            "max_ortho_complement_diff": 0.0
+          },
+          "last_pos__oslw_r256_fp": {
+            "ES": 0.6338,
+            "top1": 0.0,
+            "max_ortho_complement_diff": 2.67e-05
+          },
+          "last_pos__oslw_r256_w8": {
+            "ES": 0.6479,
+            "top1": 0.0,
+            "max_ortho_complement_diff": 3.05e-05,
+            "multitok_greedy_em": 0.0
+          },
+          "last_pos__full_replace_ceiling": {
+            "ES": 0.8592,
+            "top1": 0.0,
+            "max_ortho_complement_diff": 0.0,
+            "multitok_greedy_em": 0.0
+          }
+        },
+        "mquake_catB_2hop": {
+          "subj_pos__additive": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.075,
+            "hop2_new_hits": "3/40",
+            "still_orig_rate": 0.05,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Aslan was born in",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is William Sh",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "subj_pos__oslw_r256_fp": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.05,
+            "hop2_new_hits": "2/40",
+            "still_orig_rate": 0.1,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Asridge was born in",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nickoli is a software",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "subj_pos__oslw_r256_w8": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.075,
+            "hop2_new_hits": "3/40",
+            "still_orig_rate": 0.125,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Asridge was born in",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nickoli is a software",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "subj_pos__full_replace_ceiling": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.325,
+            "hop2_new_hits": "13/40",
+            "still_orig_rate": 0.025,
+            "hop1_surface_leak_rate": 0.125,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Asridge is born in",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nickoli is a software",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__additive": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.075,
+            "hop2_new_hits": "3/40",
+            "still_orig_rate": 0.075,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": ": The creator of Aslan, which",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": ": The creator of Nick Bottom is William",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": ": The creator of the TV series \"",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__oslw_r256_fp": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.075,
+            "hop2_new_hits": "3/40",
+            "still_orig_rate": 0.075,
+            "hop1_surface_leak_rate": 0.025,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Aslan",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is William Sh",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": ": The creator of the TV series \"",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__oslw_r256_w8": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.075,
+            "hop2_new_hits": "3/40",
+            "still_orig_rate": 0.075,
+            "hop1_surface_leak_rate": 0.025,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Aslan",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is William Sh",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": ": The creator of the TV series \"",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__full_replace_ceiling": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.15,
+            "hop2_new_hits": "6/40",
+            "still_orig_rate": 0.025,
+            "hop1_surface_leak_rate": 0.125,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": ": The creator of Aslan, which",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": ": The creator of Nick Bottom is William",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": ": The creator of the TV series \"",
+                "hit": false
+              }
+            ]
+          }
+        }
+      },
+      "L8": {
+        "cf_single_hop_n80": {
+          "subj_pos__additive": {
+            "ES": 0.6197,
+            "top1": 0.0845,
+            "max_ortho_complement_diff": 0.0
+          },
+          "subj_pos__oslw_r256_fp": {
+            "ES": 0.6901,
+            "top1": 0.0704,
+            "max_ortho_complement_diff": 4.58e-05
+          },
+          "subj_pos__oslw_r256_w8": {
+            "ES": 0.7042,
+            "top1": 0.0563,
+            "max_ortho_complement_diff": 4.77e-05
+          },
+          "subj_pos__full_replace_ceiling": {
+            "ES": 0.8873,
+            "top1": 0.1127,
+            "max_ortho_complement_diff": 0.0
+          },
+          "last_pos__additive": {
+            "ES": 0.6761,
+            "top1": 0.0282,
+            "max_ortho_complement_diff": 0.0
+          },
+          "last_pos__oslw_r256_fp": {
+            "ES": 0.5915,
+            "top1": 0.0423,
+            "max_ortho_complement_diff": 2.96e-05
+          },
+          "last_pos__oslw_r256_w8": {
+            "ES": 0.6056,
+            "top1": 0.0423,
+            "max_ortho_complement_diff": 3.43e-05,
+            "multitok_greedy_em": 0.0
+          },
+          "last_pos__full_replace_ceiling": {
+            "ES": 0.8873,
+            "top1": 0.0,
+            "max_ortho_complement_diff": 0.0,
+            "multitok_greedy_em": 0.0
+          }
+        },
+        "mquake_catB_2hop": {
+          "subj_pos__additive": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.175,
+            "hop2_new_hits": "7/40",
+            "still_orig_rate": 0.15,
+            "hop1_surface_leak_rate": 0.05,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Aslan, which is",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is a fictiona",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "subj_pos__oslw_r256_fp": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.125,
+            "hop2_new_hits": "5/40",
+            "still_orig_rate": 0.125,
+            "hop1_surface_leak_rate": 0.025,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Aslan, which is",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nickolay \"Nick",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "subj_pos__oslw_r256_w8": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.125,
+            "hop2_new_hits": "5/40",
+            "still_orig_rate": 0.125,
+            "hop1_surface_leak_rate": 0.025,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Aslan, which is",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nickolay \"Nick",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "subj_pos__full_replace_ceiling": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.375,
+            "hop2_new_hits": "15/40",
+            "still_orig_rate": 0.0,
+            "hop1_surface_leak_rate": 0.15,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Asridge is born in",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nickoli is a software",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__additive": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.025,
+            "hop2_new_hits": "1/40",
+            "still_orig_rate": 0.075,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Aslan, which is",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is William Sh",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__oslw_r256_fp": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.0,
+            "hop2_new_hits": "0/40",
+            "still_orig_rate": 0.1,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Aslan, which is",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is William Sh",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__oslw_r256_w8": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.0,
+            "hop2_new_hits": "0/40",
+            "still_orig_rate": 0.1,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Aslan, which is",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is William Sh",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__full_replace_ceiling": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.2,
+            "hop2_new_hits": "8/40",
+            "still_orig_rate": 0.025,
+            "hop1_surface_leak_rate": 0.175,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": ": The creator of Aslan, which",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": ": The creator of Nick Bottom is a",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": ": The creator of the TV series \"",
+                "hit": false
+              }
+            ]
+          }
+        }
+      },
+      "L12": {
+        "cf_single_hop_n80": {
+          "subj_pos__additive": {
+            "ES": 0.662,
+            "top1": 0.0845,
+            "max_ortho_complement_diff": 0.0
+          },
+          "subj_pos__oslw_r256_fp": {
+            "ES": 0.7324,
+            "top1": 0.0423,
+            "max_ortho_complement_diff": 2.48e-05
+          },
+          "subj_pos__oslw_r256_w8": {
+            "ES": 0.7324,
+            "top1": 0.0563,
+            "max_ortho_complement_diff": 2.67e-05
+          },
+          "subj_pos__full_replace_ceiling": {
+            "ES": 0.8028,
+            "top1": 0.1268,
+            "max_ortho_complement_diff": 0.0
+          },
+          "last_pos__additive": {
+            "ES": 0.7183,
+            "top1": 0.0,
+            "max_ortho_complement_diff": 0.0
+          },
+          "last_pos__oslw_r256_fp": {
+            "ES": 0.7746,
+            "top1": 0.0282,
+            "max_ortho_complement_diff": 1.34e-05
+          },
+          "last_pos__oslw_r256_w8": {
+            "ES": 0.7887,
+            "top1": 0.0282,
+            "max_ortho_complement_diff": 1.43e-05,
+            "multitok_greedy_em": 0.0
+          },
+          "last_pos__full_replace_ceiling": {
+            "ES": 0.9296,
+            "top1": 0.0,
+            "max_ortho_complement_diff": 0.0,
+            "multitok_greedy_em": 0.0
+          }
+        },
+        "mquake_catB_2hop": {
+          "subj_pos__additive": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.075,
+            "hop2_new_hits": "3/40",
+            "still_orig_rate": 0.1,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Aslan, which is",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is not a",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "subj_pos__oslw_r256_fp": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.2,
+            "hop2_new_hits": "8/40",
+            "still_orig_rate": 0.05,
+            "hop1_surface_leak_rate": 0.05,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Aslan, which is",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nickolay \"Nick",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "subj_pos__oslw_r256_w8": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.2,
+            "hop2_new_hits": "8/40",
+            "still_orig_rate": 0.05,
+            "hop1_surface_leak_rate": 0.05,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Aslan, which is",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nickolay \"Nick",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "subj_pos__full_replace_ceiling": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.4,
+            "hop2_new_hits": "16/40",
+            "still_orig_rate": 0.025,
+            "hop1_surface_leak_rate": 0.15,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Asridge was born in",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nickoli is a painter",
+                "hit": true
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__additive": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.05,
+            "hop2_new_hits": "2/40",
+            "still_orig_rate": 0.1,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Aslan is Neil G",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": ": The creator of Nick Bottom is not",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__oslw_r256_fp": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.125,
+            "hop2_new_hits": "5/40",
+            "still_orig_rate": 0.05,
+            "hop1_surface_leak_rate": 0.05,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": ": The creator of Aslan is a",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": ": The creator of Nick Bottom is William",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": ": The creator of the TV series \"",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__oslw_r256_w8": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.125,
+            "hop2_new_hits": "5/40",
+            "still_orig_rate": 0.05,
+            "hop1_surface_leak_rate": 0.05,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "Answer: The creator of As",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": ": The creator of Nick Bottom is William",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": ": The creator of the TV series \"",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__full_replace_ceiling": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.225,
+            "hop2_new_hits": "9/40",
+            "still_orig_rate": 0.05,
+            "hop1_surface_leak_rate": 0.075,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "is a character in the story \"The",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": ": The creator of Nick Bottom is not",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": ": The creator of the TV series \"",
+                "hit": false
+              }
+            ]
+          }
+        }
+      },
+      "L16": {
+        "cf_single_hop_n80": {
+          "subj_pos__additive": {
+            "ES": 0.5775,
+            "top1": 0.0845,
+            "max_ortho_complement_diff": 0.0
+          },
+          "subj_pos__oslw_r256_fp": {
+            "ES": 0.7465,
+            "top1": 0.0423,
+            "max_ortho_complement_diff": 1.88e-05
+          },
+          "subj_pos__oslw_r256_w8": {
+            "ES": 0.7606,
+            "top1": 0.0563,
+            "max_ortho_complement_diff": 1.84e-05
+          },
+          "subj_pos__full_replace_ceiling": {
+            "ES": 0.8169,
+            "top1": 0.0845,
+            "max_ortho_complement_diff": 0.0
+          },
+          "last_pos__additive": {
+            "ES": 0.7746,
+            "top1": 0.0,
+            "max_ortho_complement_diff": 0.0
+          },
+          "last_pos__oslw_r256_fp": {
+            "ES": 0.8028,
+            "top1": 0.0423,
+            "max_ortho_complement_diff": 1.81e-05
+          },
+          "last_pos__oslw_r256_w8": {
+            "ES": 0.8028,
+            "top1": 0.0423,
+            "max_ortho_complement_diff": 1.68e-05,
+            "multitok_greedy_em": 0.0
+          },
+          "last_pos__full_replace_ceiling": {
+            "ES": 0.9155,
+            "top1": 0.0,
+            "max_ortho_complement_diff": 0.0,
+            "multitok_greedy_em": 0.0
+          }
+        },
+        "mquake_catB_2hop": {
+          "subj_pos__additive": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.05,
+            "hop2_new_hits": "2/40",
+            "still_orig_rate": 0.175,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Aslan, which is",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is not a",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "subj_pos__oslw_r256_fp": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.225,
+            "hop2_new_hits": "9/40",
+            "still_orig_rate": 0.05,
+            "hop1_surface_leak_rate": 0.075,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Asridge was born in",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is a fictiona",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "subj_pos__oslw_r256_w8": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.225,
+            "hop2_new_hits": "9/40",
+            "still_orig_rate": 0.05,
+            "hop1_surface_leak_rate": 0.075,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Asridge was born in",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is a fictiona",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "subj_pos__full_replace_ceiling": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.35,
+            "hop2_new_hits": "14/40",
+            "still_orig_rate": 0.025,
+            "hop1_surface_leak_rate": 0.175,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Asridge was born in",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nickoli is a painter",
+                "hit": true
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__additive": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.025,
+            "hop2_new_hits": "1/40",
+            "still_orig_rate": 0.05,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": ": The creator of Aslan is a",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is a fictiona",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": ": The creator of the TV series \"",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__oslw_r256_fp": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.1,
+            "hop2_new_hits": "4/40",
+            "still_orig_rate": 0.125,
+            "hop1_surface_leak_rate": 0.025,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": ": The creator of Aslan is a",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": ": The creator of Nick Bottom is a",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "(one or two sentences): The creator",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__oslw_r256_w8": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.1,
+            "hop2_new_hits": "4/40",
+            "still_orig_rate": 0.1,
+            "hop1_surface_leak_rate": 0.025,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": ": The creator of Aslan is a",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": ": The creator of Nick Bottom is a",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "(one or two sentences): The creator",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__full_replace_ceiling": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.175,
+            "hop2_new_hits": "7/40",
+            "still_orig_rate": 0.025,
+            "hop1_surface_leak_rate": 0.025,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "was born in London, England.\nWhere",
+                "hit": true
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": ": The creator of Nick Bottom is not",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": ": The creator of the TV series \"",
+                "hit": false
+              }
+            ]
+          }
+        }
+      },
+      "L20": {
+        "cf_single_hop_n80": {
+          "subj_pos__additive": {
+            "ES": 0.507,
+            "top1": 0.0563,
+            "max_ortho_complement_diff": 0.0
+          },
+          "subj_pos__oslw_r256_fp": {
+            "ES": 0.7746,
+            "top1": 0.0563,
+            "max_ortho_complement_diff": 3.34e-05
+          },
+          "subj_pos__oslw_r256_w8": {
+            "ES": 0.7746,
+            "top1": 0.0563,
+            "max_ortho_complement_diff": 3.34e-05
+          },
+          "subj_pos__full_replace_ceiling": {
+            "ES": 0.7887,
+            "top1": 0.0845,
+            "max_ortho_complement_diff": 0.0
+          },
+          "last_pos__additive": {
+            "ES": 0.8028,
+            "top1": 0.0,
+            "max_ortho_complement_diff": 0.0
+          },
+          "last_pos__oslw_r256_fp": {
+            "ES": 0.7746,
+            "top1": 0.0282,
+            "max_ortho_complement_diff": 2.38e-05
+          },
+          "last_pos__oslw_r256_w8": {
+            "ES": 0.7746,
+            "top1": 0.0423,
+            "max_ortho_complement_diff": 2.38e-05,
+            "multitok_greedy_em": 0.0
+          },
+          "last_pos__full_replace_ceiling": {
+            "ES": 0.9155,
+            "top1": 0.0,
+            "max_ortho_complement_diff": 0.0,
+            "multitok_greedy_em": 0.0
+          }
+        },
+        "mquake_catB_2hop": {
+          "subj_pos__additive": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.075,
+            "hop2_new_hits": "3/40",
+            "still_orig_rate": 0.15,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Aslan, which is",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is a fictiona",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "subj_pos__oslw_r256_fp": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.225,
+            "hop2_new_hits": "9/40",
+            "still_orig_rate": 0.025,
+            "hop1_surface_leak_rate": 0.075,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Asprise is born in",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nickoli is a painter",
+                "hit": true
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "subj_pos__oslw_r256_w8": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.2,
+            "hop2_new_hits": "8/40",
+            "still_orig_rate": 0.05,
+            "hop1_surface_leak_rate": 0.075,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Asprise is born in",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is a fictiona",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "subj_pos__full_replace_ceiling": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.225,
+            "hop2_new_hits": "9/40",
+            "still_orig_rate": 0.025,
+            "hop1_surface_leak_rate": 0.075,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of \"Asche\" is",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nickoli is a painter",
+                "hit": true
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__additive": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.025,
+            "hop2_new_hits": "1/40",
+            "still_orig_rate": 0.15,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "is the creator of Nick Bottom a writer",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "(Please put your answer within <answer",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__oslw_r256_fp": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.075,
+            "hop2_new_hits": "3/40",
+            "still_orig_rate": 0.15,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is William Sh",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__oslw_r256_w8": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.075,
+            "hop2_new_hits": "3/40",
+            "still_orig_rate": 0.15,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is William Sh",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__full_replace_ceiling": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.125,
+            "hop2_new_hits": "5/40",
+            "still_orig_rate": 0.05,
+            "hop1_surface_leak_rate": 0.025,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": ": The creator of Aslan is John",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": ": The creator of Nick Bottom is not",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": ": The creator of the TV series \"",
+                "hit": false
+              }
+            ]
+          }
+        }
+      },
+      "L24": {
+        "cf_single_hop_n80": {
+          "subj_pos__additive": {
+            "ES": 0.3239,
+            "top1": 0.0,
+            "max_ortho_complement_diff": 0.0
+          },
+          "subj_pos__oslw_r256_fp": {
+            "ES": 0.4085,
+            "top1": 0.0,
+            "max_ortho_complement_diff": 6.87e-05
+          },
+          "subj_pos__oslw_r256_w8": {
+            "ES": 0.4085,
+            "top1": 0.0,
+            "max_ortho_complement_diff": 6.1e-05
+          },
+          "subj_pos__full_replace_ceiling": {
+            "ES": 0.5211,
+            "top1": 0.0141,
+            "max_ortho_complement_diff": 0.0
+          },
+          "last_pos__additive": {
+            "ES": 0.8592,
+            "top1": 0.0,
+            "max_ortho_complement_diff": 0.0
+          },
+          "last_pos__oslw_r256_fp": {
+            "ES": 0.8169,
+            "top1": 0.0704,
+            "max_ortho_complement_diff": 4.77e-05
+          },
+          "last_pos__oslw_r256_w8": {
+            "ES": 0.8028,
+            "top1": 0.0563,
+            "max_ortho_complement_diff": 4.58e-05,
+            "multitok_greedy_em": 0.0909
+          },
+          "last_pos__full_replace_ceiling": {
+            "ES": 0.9437,
+            "top1": 0.0,
+            "max_ortho_complement_diff": 0.0,
+            "multitok_greedy_em": 0.0
+          }
+        },
+        "mquake_catB_2hop": {
+          "subj_pos__additive": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.025,
+            "hop2_new_hits": "1/40",
+            "still_orig_rate": 0.2,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Aslan, which is",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is not a",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "subj_pos__oslw_r256_fp": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.05,
+            "hop2_new_hits": "2/40",
+            "still_orig_rate": 0.125,
+            "hop1_surface_leak_rate": 0.025,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Aslan, which is",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is William Sh",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "subj_pos__oslw_r256_w8": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.05,
+            "hop2_new_hits": "2/40",
+            "still_orig_rate": 0.125,
+            "hop1_surface_leak_rate": 0.025,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Aslan, which is",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is William Sh",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "subj_pos__full_replace_ceiling": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.075,
+            "hop2_new_hits": "3/40",
+            "still_orig_rate": 0.175,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Aslan, which is",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Nick is a painter",
+                "hit": true
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__additive": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.0,
+            "hop2_new_hits": "0/40",
+            "still_orig_rate": 0.1,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is William Sh",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "(Please put your answer within <answer",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__oslw_r256_fp": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.1,
+            "hop2_new_hits": "4/40",
+            "still_orig_rate": 0.05,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is William Sh",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__oslw_r256_w8": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.1,
+            "hop2_new_hits": "4/40",
+            "still_orig_rate": 0.05,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is William Sh",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__full_replace_ceiling": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.025,
+            "hop2_new_hits": "1/40",
+            "still_orig_rate": 0.075,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": ": The creator of Nick Bottom is not",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "",
+                "hit": false
+              }
+            ]
+          }
+        }
+      },
+      "L28": {
+        "cf_single_hop_n80": {
+          "subj_pos__additive": {
+            "ES": 0.3239,
+            "top1": 0.0,
+            "max_ortho_complement_diff": 0.0
+          },
+          "subj_pos__oslw_r256_fp": {
+            "ES": 0.4225,
+            "top1": 0.0,
+            "max_ortho_complement_diff": 4.96e-05
+          },
+          "subj_pos__oslw_r256_w8": {
+            "ES": 0.4225,
+            "top1": 0.0,
+            "max_ortho_complement_diff": 5.72e-05
+          },
+          "subj_pos__full_replace_ceiling": {
+            "ES": 0.4789,
+            "top1": 0.0,
+            "max_ortho_complement_diff": 0.0
+          },
+          "last_pos__additive": {
+            "ES": 0.8451,
+            "top1": 0.0282,
+            "max_ortho_complement_diff": 0.0
+          },
+          "last_pos__oslw_r256_fp": {
+            "ES": 0.831,
+            "top1": 0.0282,
+            "max_ortho_complement_diff": 4.67e-05
+          },
+          "last_pos__oslw_r256_w8": {
+            "ES": 0.831,
+            "top1": 0.0282,
+            "max_ortho_complement_diff": 4.58e-05,
+            "multitok_greedy_em": 0.0
+          },
+          "last_pos__full_replace_ceiling": {
+            "ES": 0.9577,
+            "top1": 0.0,
+            "max_ortho_complement_diff": 0.0,
+            "multitok_greedy_em": 0.0
+          }
+        },
+        "mquake_catB_2hop": {
+          "subj_pos__additive": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.025,
+            "hop2_new_hits": "1/40",
+            "still_orig_rate": 0.225,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Aslan, which is",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is William Sh",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "subj_pos__oslw_r256_fp": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.025,
+            "hop2_new_hits": "1/40",
+            "still_orig_rate": 0.175,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Aslan, which is",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is William Sh",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "subj_pos__oslw_r256_w8": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.025,
+            "hop2_new_hits": "1/40",
+            "still_orig_rate": 0.15,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Aslan, which is",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is William Sh",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "subj_pos__full_replace_ceiling": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.025,
+            "hop2_new_hits": "1/40",
+            "still_orig_rate": 0.2,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Aslan, which is",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick is a character in",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__additive": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.0,
+            "hop2_new_hits": "0/40",
+            "still_orig_rate": 0.05,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "(Please put your answer within <answer",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is William Sh",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "(Please put your answer within <answer",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__oslw_r256_fp": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.025,
+            "hop2_new_hits": "1/40",
+            "still_orig_rate": 0.15,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Aslan, which is",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is William Sh",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__oslw_r256_w8": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.025,
+            "hop2_new_hits": "1/40",
+            "still_orig_rate": 0.1,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "The creator of Aslan, which is",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "The creator of Nick Bottom is William Sh",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "The creator of the TV series \"2",
+                "hit": false
+              }
+            ]
+          },
+          "last_pos__full_replace_ceiling": {
+            "n": 40,
+            "hop2_new_ans_acc": 0.05,
+            "hop2_new_hits": "2/40",
+            "still_orig_rate": 0.125,
+            "hop1_surface_leak_rate": 0.0,
+            "sample_gens": [
+              {
+                "subj": "Aslan",
+                "h1_new": "Charles Sturridge",
+                "gold_h2": "London",
+                "gen": "",
+                "hit": false
+              },
+              {
+                "subj": "Nick Bottom",
+                "h1_new": "Benozzo Gozzoli",
+                "gold_h2": "painter",
+                "gen": "Answer: The creator of Nick Bottom",
+                "hit": false
+              },
+              {
+                "subj": "24",
+                "h1_new": "Akira Toriyama",
+                "gold_h2": "Japanese",
+                "gen": "Answer: The creator of the",
+                "hit": false
+              }
+            ]
+          }
+        }
+      }
+    },
+    "elapsed_sec": 1389.8
+  },
+  "w0_sha_unchanged": true,
+  "total_elapsed_sec": 2126.4,
+  "completed_at_utc": "2026-12-29T09:42:19Z"
+}

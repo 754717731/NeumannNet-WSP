@@ -1,0 +1,27 @@
+{
+  "cf_train.jsonl": {
+    "rows": 4000,
+    "lf_sha256": "22b6e3774387f36e0f54aa579040fcfa7750fc2d722e495fb9cc0b446c3b3903",
+    "raw_crlf_sha256": "d3d3d842bec64db3f1f40de0653d51c291a43869e355776529b73c32c94336c1"
+  },
+  "cf_dev_500.jsonl": {
+    "rows": 500,
+    "lf_sha256": "520861163351984c4efc8189fc48737ce8f381c6c92cd57a3a12d3fb65ec91b0",
+    "raw_crlf_sha256": "b5377212cba14460df7f8be322897dc07b3b2bc92f86857d3752fd7c264eea0f"
+  },
+  "cf_test_500_sealed.jsonl": {
+    "rows": 500,
+    "lf_sha256": "5e841df74447beacabf9262cc7af9effbcd248d268b0eb4e3974da4e9204759d",
+    "raw_crlf_sha256": "625e968ed174d74bd9ff98a2015a6a8991ea0a6e6014d251330b9d3a883943ed"
+  },
+  "chomsky_test_4000_sealed.jsonl": {
+    "rows": 4000,
+    "lf_sha256": "c8b445024e0cbc441935ed272ecfc7e696c6a9afbad74c38dfc0d04eeb8a8fc8",
+    "raw_crlf_sha256": "e477bf585277bf43d6d6f873907130fde8f4d2fc334903c9404afd8d8a82fcec"
+  },
+  "arith_test_500_sealed.jsonl": {
+    "rows": 500,
+    "lf_sha256": "183612a4c4a435d6e7cb1404fcae11cb2e79d6fba10a0e19d198c45cd49a5b59",
+    "raw_crlf_sha256": "6cbf88c92381a0b820d88d6bcf4c21e806b0b0e9df9c6f7169d82fbe812c82b1"
+  }
+}

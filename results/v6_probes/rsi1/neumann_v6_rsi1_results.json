@@ -1,0 +1,656 @@
+{
+  "schema": "neumann_v6_rsi_iter1_v1",
+  "gpu": "NVIDIA L4",
+  "w0_sha_unchanged": true,
+  "w0_sha256": "91e6502c7b75f2011e35650e5c275b3b3be9743edae1acf8e295d64007760f57",
+  "elapsed_sec": 477.5,
+  "completed_at_utc": "2026-12-29T14:29:15Z",
+  "part1_oos_subspace_audit": {
+    "L8": {
+      "oos_var_old_N320_r256": 0.2887,
+      "oos_var_new_N3200_r256": 0.4041,
+      "oos_var_new_N3200_r352": 0.4507,
+      "oos_var_diffSVD_r256": 0.2606,
+      "gain_3200_vs_320_pp": 11.54
+    },
+    "L10": {
+      "oos_var_old_N320_r256": 0.3938,
+      "oos_var_new_N3200_r256": 0.5349,
+      "oos_var_new_N3200_r352": 0.5854,
+      "oos_var_diffSVD_r256": 0.3485,
+      "gain_3200_vs_320_pp": 14.11
+    },
+    "L12": {
+      "oos_var_old_N320_r256": 0.4711,
+      "oos_var_new_N3200_r256": 0.6141,
+      "oos_var_new_N3200_r352": 0.6666,
+      "oos_var_diffSVD_r256": 0.4009,
+      "gain_3200_vs_320_pp": 14.3
+    },
+    "L14": {
+      "oos_var_old_N320_r256": 0.5385,
+      "oos_var_new_N3200_r256": 0.6771,
+      "oos_var_new_N3200_r352": 0.732,
+      "oos_var_diffSVD_r256": 0.4522,
+      "gain_3200_vs_320_pp": 13.86
+    },
+    "L16": {
+      "oos_var_old_N320_r256": 0.5772,
+      "oos_var_new_N3200_r256": 0.7107,
+      "oos_var_new_N3200_r352": 0.7663,
+      "oos_var_diffSVD_r256": 0.4928,
+      "gain_3200_vs_320_pp": 13.35
+    },
+    "L20": {
+      "oos_var_old_N320_r256": 0.6313,
+      "oos_var_new_N3200_r256": 0.7616,
+      "oos_var_new_N3200_r352": 0.8148,
+      "oos_var_diffSVD_r256": 0.5112,
+      "gain_3200_vs_320_pp": 13.02
+    }
+  },
+  "part2_mquake_catB_filter": {
+    "total_catB_candidates": 240,
+    "hop2_known_by_qwen": 62,
+    "verified_probe_cases": 60,
+    "base_hits_orig_ans": 26,
+    "base_hits_orig_rate": 0.4333,
+    "base_hits_new_ans": 0
+  },
+  "part2_mquake_catB_results": {
+    "L12_additive_baseline": {
+      "n": 60,
+      "hop2_new_acc": 0.3,
+      "hop2_new_hits": "18/60",
+      "still_orig_rate": 0.3,
+      "h1_leak_rate": 0.0333,
+      "max_ortho_diff": 0.0,
+      "samples": [
+        {
+          "subj": "Aslan",
+          "h1": "Charles Sturridge",
+          "gold_h2": "London",
+          "gen": "London",
+          "hit": true
+        },
+        {
+          "subj": "Nick Bottom",
+          "h1": "Benozzo Gozzoli",
+          "gold_h2": "painter",
+          "gen": "Painter",
+          "hit": true
+        },
+        {
+          "subj": "24",
+          "h1": "Akira Toriyama",
+          "gold_h2": "Japanese",
+          "gen": "Japanese",
+          "hit": true
+        },
+        {
+          "subj": "Zhang Yimou",
+          "h1": "Ghana",
+          "gold_h2": "Nana Akufo-Addo",
+          "gen": "President of China",
+          "hit": false
+        }
+      ]
+    },
+    "L12_old_N320_r256_1tok_W8": {
+      "n": 60,
+      "hop2_new_acc": 0.4333,
+      "hop2_new_hits": "26/60",
+      "still_orig_rate": 0.1833,
+      "h1_leak_rate": 0.05,
+      "max_ortho_diff": 1.34e-05,
+      "samples": [
+        {
+          "subj": "Aslan",
+          "h1": "Charles Sturridge",
+          "gold_h2": "London",
+          "gen": "England",
+          "hit": false
+        },
+        {
+          "subj": "Nick Bottom",
+          "h1": "Benozzo Gozzoli",
+          "gold_h2": "painter",
+          "gen": "Actor",
+          "hit": false
+        },
+        {
+          "subj": "24",
+          "h1": "Akira Toriyama",
+          "gold_h2": "Japanese",
+          "gen": "Japanese",
+          "hit": true
+        },
+        {
+          "subj": "Zhang Yimou",
+          "h1": "Ghana",
+          "gold_h2": "Nana Akufo-Addo",
+          "gen": "President of China",
+          "hit": false
+        }
+      ]
+    },
+    "L12_new_N3200_r256_1tok_W8": {
+      "n": 60,
+      "hop2_new_acc": 0.6167,
+      "hop2_new_hits": "37/60",
+      "still_orig_rate": 0.05,
+      "h1_leak_rate": 0.0667,
+      "max_ortho_diff": 1.43e-05,
+      "samples": [
+        {
+          "subj": "Aslan",
+          "h1": "Charles Sturridge",
+          "gold_h2": "London",
+          "gen": "England",
+          "hit": false
+        },
+        {
+          "subj": "Nick Bottom",
+          "h1": "Benozzo Gozzoli",
+          "gold_h2": "painter",
+          "gen": "Artist",
+          "hit": false
+        },
+        {
+          "subj": "24",
+          "h1": "Akira Toriyama",
+          "gold_h2": "Japanese",
+          "gen": "Japanese",
+          "hit": true
+        },
+        {
+          "subj": "Zhang Yimou",
+          "h1": "Ghana",
+          "gold_h2": "Nana Akufo-Addo",
+          "gen": "President of Ghana",
+          "hit": false
+        }
+      ]
+    },
+    "L12_new_N3200_r256_span_W8": {
+      "n": 60,
+      "hop2_new_acc": 0.65,
+      "hop2_new_hits": "39/60",
+      "still_orig_rate": 0.05,
+      "h1_leak_rate": 0.0833,
+      "max_ortho_diff": 1.43e-05,
+      "samples": [
+        {
+          "subj": "Aslan",
+          "h1": "Charles Sturridge",
+          "gold_h2": "London",
+          "gen": "England",
+          "hit": false
+        },
+        {
+          "subj": "Nick Bottom",
+          "h1": "Benozzo Gozzoli",
+          "gold_h2": "painter",
+          "gen": "Artist",
+          "hit": false
+        },
+        {
+          "subj": "24",
+          "h1": "Akira Toriyama",
+          "gold_h2": "Japanese",
+          "gen": "Japanese",
+          "hit": true
+        },
+        {
+          "subj": "Zhang Yimou",
+          "h1": "Ghana",
+          "gold_h2": "Nana Akufo-Addo",
+          "gen": "President of Ghana",
+          "hit": false
+        }
+      ]
+    },
+    "L12_new_N3200_r352_span_W8": {
+      "n": 60,
+      "hop2_new_acc": 0.6667,
+      "hop2_new_hits": "40/60",
+      "still_orig_rate": 0.0667,
+      "h1_leak_rate": 0.0833,
+      "max_ortho_diff": 1.72e-05,
+      "samples": [
+        {
+          "subj": "Aslan",
+          "h1": "Charles Sturridge",
+          "gold_h2": "London",
+          "gen": "France",
+          "hit": false
+        },
+        {
+          "subj": "Nick Bottom",
+          "h1": "Benozzo Gozzoli",
+          "gold_h2": "painter",
+          "gen": "Painter",
+          "hit": true
+        },
+        {
+          "subj": "24",
+          "h1": "Akira Toriyama",
+          "gold_h2": "Japanese",
+          "gen": "Japanese",
+          "hit": true
+        },
+        {
+          "subj": "Zhang Yimou",
+          "h1": "Ghana",
+          "gold_h2": "Nana Akufo-Addo",
+          "gen": "President of Ghana",
+          "hit": false
+        }
+      ]
+    },
+    "L12_diffSVD_r256_span_W8": {
+      "n": 60,
+      "hop2_new_acc": 0.4833,
+      "hop2_new_hits": "29/60",
+      "still_orig_rate": 0.15,
+      "h1_leak_rate": 0.0833,
+      "max_ortho_diff": 1.19e-05,
+      "samples": [
+        {
+          "subj": "Aslan",
+          "h1": "Charles Sturridge",
+          "gold_h2": "London",
+          "gen": "England",
+          "hit": false
+        },
+        {
+          "subj": "Nick Bottom",
+          "h1": "Benozzo Gozzoli",
+          "gold_h2": "painter",
+          "gen": "Actor",
+          "hit": false
+        },
+        {
+          "subj": "24",
+          "h1": "Akira Toriyama",
+          "gold_h2": "Japanese",
+          "gen": "English",
+          "hit": false
+        },
+        {
+          "subj": "Zhang Yimou",
+          "h1": "Ghana",
+          "gold_h2": "Nana Akufo-Addo",
+          "gen": "President of Ghana",
+          "hit": false
+        }
+      ]
+    },
+    "L12_full_span_replace_ceil": {
+      "n": 60,
+      "hop2_new_acc": 0.7667,
+      "hop2_new_hits": "46/60",
+      "still_orig_rate": 0.0167,
+      "h1_leak_rate": 0.0833,
+      "max_ortho_diff": 0.0,
+      "samples": [
+        {
+          "subj": "Aslan",
+          "h1": "Charles Sturridge",
+          "gold_h2": "London",
+          "gen": "France",
+          "hit": false
+        },
+        {
+          "subj": "Nick Bottom",
+          "h1": "Benozzo Gozzoli",
+          "gold_h2": "painter",
+          "gen": "Painter",
+          "hit": true
+        },
+        {
+          "subj": "24",
+          "h1": "Akira Toriyama",
+          "gold_h2": "Japanese",
+          "gen": "Japanese",
+          "hit": true
+        },
+        {
+          "subj": "Zhang Yimou",
+          "h1": "Ghana",
+          "gold_h2": "Nana Akufo-Addo",
+          "gen": "President of Ghana",
+          "hit": false
+        }
+      ]
+    },
+    "L16_new_N3200_r256_span_W8": {
+      "n": 60,
+      "hop2_new_acc": 0.6167,
+      "hop2_new_hits": "37/60",
+      "still_orig_rate": 0.0667,
+      "h1_leak_rate": 0.0667,
+      "max_ortho_diff": 2.29e-05,
+      "samples": [
+        {
+          "subj": "Aslan",
+          "h1": "Charles Sturridge",
+          "gold_h2": "London",
+          "gen": "England",
+          "hit": false
+        },
+        {
+          "subj": "Nick Bottom",
+          "h1": "Benozzo Gozzoli",
+          "gold_h2": "painter",
+          "gen": "Painter",
+          "hit": true
+        },
+        {
+          "subj": "24",
+          "h1": "Akira Toriyama",
+          "gold_h2": "Japanese",
+          "gen": "Japanese",
+          "hit": true
+        },
+        {
+          "subj": "Zhang Yimou",
+          "h1": "Ghana",
+          "gold_h2": "Nana Akufo-Addo",
+          "gen": "President of Ghana",
+          "hit": false
+        }
+      ]
+    },
+    "L16_new_N3200_r352_span_W8": {
+      "n": 60,
+      "hop2_new_acc": 0.6833,
+      "hop2_new_hits": "41/60",
+      "still_orig_rate": 0.0667,
+      "h1_leak_rate": 0.0667,
+      "max_ortho_diff": 2.15e-05,
+      "samples": [
+        {
+          "subj": "Aslan",
+          "h1": "Charles Sturridge",
+          "gold_h2": "London",
+          "gen": "England",
+          "hit": false
+        },
+        {
+          "subj": "Nick Bottom",
+          "h1": "Benozzo Gozzoli",
+          "gold_h2": "painter",
+          "gen": "Painter",
+          "hit": true
+        },
+        {
+          "subj": "24",
+          "h1": "Akira Toriyama",
+          "gold_h2": "Japanese",
+          "gen": "Japanese",
+          "hit": true
+        },
+        {
+          "subj": "Zhang Yimou",
+          "h1": "Ghana",
+          "gold_h2": "Nana Akufo-Addo",
+          "gen": "President of Ghana",
+          "hit": false
+        }
+      ]
+    },
+    "L16_full_span_replace_ceil": {
+      "n": 60,
+      "hop2_new_acc": 0.6333,
+      "hop2_new_hits": "38/60",
+      "still_orig_rate": 0.0833,
+      "h1_leak_rate": 0.0833,
+      "max_ortho_diff": 0.0,
+      "samples": [
+        {
+          "subj": "Aslan",
+          "h1": "Charles Sturridge",
+          "gold_h2": "London",
+          "gen": "England",
+          "hit": false
+        },
+        {
+          "subj": "Nick Bottom",
+          "h1": "Benozzo Gozzoli",
+          "gold_h2": "painter",
+          "gen": "Painter",
+          "hit": true
+        },
+        {
+          "subj": "24",
+          "h1": "Akira Toriyama",
+          "gold_h2": "Japanese",
+          "gen": "Japanese",
+          "hit": true
+        },
+        {
+          "subj": "Zhang Yimou",
+          "h1": "Ghana",
+          "gold_h2": "Nana Akufo-Addo",
+          "gen": "President of Ghana",
+          "hit": false
+        }
+      ]
+    },
+    "L10_14_dual_r256_span_W8": {
+      "n": 60,
+      "hop2_new_acc": 0.6833,
+      "hop2_new_hits": "41/60",
+      "still_orig_rate": 0.0333,
+      "h1_leak_rate": 0.0667,
+      "max_ortho_diff": 1.23e-05,
+      "samples": [
+        {
+          "subj": "Aslan",
+          "h1": "Charles Sturridge",
+          "gold_h2": "London",
+          "gen": "France",
+          "hit": false
+        },
+        {
+          "subj": "Nick Bottom",
+          "h1": "Benozzo Gozzoli",
+          "gold_h2": "painter",
+          "gen": "Painter",
+          "hit": true
+        },
+        {
+          "subj": "24",
+          "h1": "Akira Toriyama",
+          "gold_h2": "Japanese",
+          "gen": "Japanese",
+          "hit": true
+        },
+        {
+          "subj": "Zhang Yimou",
+          "h1": "Ghana",
+          "gold_h2": "Nana Akufo-Addo",
+          "gen": "President of Ghana",
+          "hit": false
+        }
+      ]
+    },
+    "L10_14_dual_r352_span_W8": {
+      "n": 60,
+      "hop2_new_acc": 0.7,
+      "hop2_new_hits": "42/60",
+      "still_orig_rate": 0.0333,
+      "h1_leak_rate": 0.0667,
+      "max_ortho_diff": 1.31e-05,
+      "samples": [
+        {
+          "subj": "Aslan",
+          "h1": "Charles Sturridge",
+          "gold_h2": "London",
+          "gen": "France",
+          "hit": false
+        },
+        {
+          "subj": "Nick Bottom",
+          "h1": "Benozzo Gozzoli",
+          "gold_h2": "painter",
+          "gen": "Painter",
+          "hit": true
+        },
+        {
+          "subj": "24",
+          "h1": "Akira Toriyama",
+          "gold_h2": "Japanese",
+          "gen": "Japanese",
+          "hit": true
+        },
+        {
+          "subj": "Zhang Yimou",
+          "h1": "Ghana",
+          "gold_h2": "Nana Akufo-Addo",
+          "gen": "President of Ghana",
+          "hit": false
+        }
+      ]
+    },
+    "L8_12_16_tri_r256_span_W8": {
+      "n": 60,
+      "hop2_new_acc": 0.7333,
+      "hop2_new_hits": "44/60",
+      "still_orig_rate": 0.0333,
+      "h1_leak_rate": 0.0667,
+      "max_ortho_diff": 1.43e-05,
+      "samples": [
+        {
+          "subj": "Aslan",
+          "h1": "Charles Sturridge",
+          "gold_h2": "London",
+          "gen": "England",
+          "hit": false
+        },
+        {
+          "subj": "Nick Bottom",
+          "h1": "Benozzo Gozzoli",
+          "gold_h2": "painter",
+          "gen": "Painter",
+          "hit": true
+        },
+        {
+          "subj": "24",
+          "h1": "Akira Toriyama",
+          "gold_h2": "Japanese",
+          "gen": "Japanese",
+          "hit": true
+        },
+        {
+          "subj": "Zhang Yimou",
+          "h1": "Ghana",
+          "gold_h2": "Nana Akufo-Addo",
+          "gen": "President of Ghana",
+          "hit": false
+        }
+      ]
+    },
+    "L8_12_16_tri_r352_span_W8": {
+      "n": 60,
+      "hop2_new_acc": 0.6833,
+      "hop2_new_hits": "41/60",
+      "still_orig_rate": 0.0667,
+      "h1_leak_rate": 0.0667,
+      "max_ortho_diff": 1.14e-05,
+      "samples": [
+        {
+          "subj": "Aslan",
+          "h1": "Charles Sturridge",
+          "gold_h2": "London",
+          "gen": "England",
+          "hit": false
+        },
+        {
+          "subj": "Nick Bottom",
+          "h1": "Benozzo Gozzoli",
+          "gold_h2": "painter",
+          "gen": "Painter",
+          "hit": true
+        },
+        {
+          "subj": "24",
+          "h1": "Akira Toriyama",
+          "gold_h2": "Japanese",
+          "gen": "Japanese",
+          "hit": true
+        },
+        {
+          "subj": "Zhang Yimou",
+          "h1": "Ghana",
+          "gold_h2": "Nana Akufo-Addo",
+          "gen": "President of Ghana",
+          "hit": false
+        }
+      ]
+    },
+    "L8_12_16_tri_full_replace_ceil": {
+      "n": 60,
+      "hop2_new_acc": 0.65,
+      "hop2_new_hits": "39/60",
+      "still_orig_rate": 0.05,
+      "h1_leak_rate": 0.0667,
+      "max_ortho_diff": 0.0,
+      "samples": [
+        {
+          "subj": "Aslan",
+          "h1": "Charles Sturridge",
+          "gold_h2": "London",
+          "gen": "England",
+          "hit": false
+        },
+        {
+          "subj": "Nick Bottom",
+          "h1": "Benozzo Gozzoli",
+          "gold_h2": "painter",
+          "gen": "Painter",
+          "hit": true
+        },
+        {
+          "subj": "24",
+          "h1": "Akira Toriyama",
+          "gold_h2": "Japanese",
+          "gen": "Japanese",
+          "hit": true
+        },
+        {
+          "subj": "Zhang Yimou",
+          "h1": "Ghana",
+          "gold_h2": "Nana Akufo-Addo",
+          "gen": "President of Ghana",
+          "hit": false
+        }
+      ]
+    }
+  },
+  "part3_subspace_transport_65k": {
+    "L28_last_pos_Wtrans_65k": {
+      "params": 65793,
+      "train_sec": 59.9,
+      "alpha_erase_learned": 1.0865,
+      "cf_dev_n200_ES": 1.0,
+      "cf_dev_n200_Top1": 0.99,
+      "cf_dev_n100_PS": 1.0,
+      "cf_dev_n100_PS_Top1": 1.0,
+      "multitok_greedy_EM": "2/4 (50.0%)",
+      "max_ortho_complement_diff": 0.0001068
+    },
+    "L16_last_pos_Wtrans_65k": {
+      "params": 65793,
+      "train_sec": 72.3,
+      "alpha_erase_learned": 1.0084,
+      "cf_dev_n200_ES": 1.0,
+      "cf_dev_n200_Top1": 0.995,
+      "cf_dev_n100_PS": 1.0,
+      "cf_dev_n100_PS_Top1": 1.0,
+      "multitok_greedy_EM": "3/4 (75.0%)",
+      "max_ortho_complement_diff": 3.77e-05
+    }
+  }
+}

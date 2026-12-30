@@ -1,0 +1,37 @@
+{
+  "completed_at_utc": "2026-12-30T05:38:14Z",
+  "results_file": "neumann_v6_gate2_closure_results.json",
+  "results_sha256": "edaebcca100be24f1522786cb2835c307d22558ebc449dbdbf1129b952239f50",
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "gpu": "NVIDIA L4",
+  "w0_sha256": "91e6502c7b75f2011e35650e5c275b3b3be9743edae1acf8e295d64007760f57",
+  "ckpt_v54_seed0_sha256": "68675880fa0f1ecf179e10fef1f26330da33d89bf60f83f80dc771cebb3e5012",
+  "ckpt_v60_seed0_sha256": "600d8836b458f494bfe4ec3cbd2dbc27db7345ac7af9343b1e86ac2750145925",
+  "ast_and_source_sha256": {
+    "core_v6.py": {
+      "passed": true,
+      "methods_checked": 19,
+      "sha256": "ee8cf4a059ea37373654d86237582260ead197785140dc4d9b9a0c4dcfdc90dc"
+    },
+    "qwen_dualrail_v6.py": {
+      "passed": true,
+      "methods_checked": 19,
+      "sha256": "42329942e2575e2678843f219c5585a87e75ee7353f4a958c7dffdf7dff01900"
+    },
+    "run_v6_qwen4b_suite.py_sha256": "85651d073469dc085c2274c2f2a3d466408fbf9289b18b3b2b90da915c846f01",
+    "run_v6_gate2_closure.py_sha256": "c80367a46b3c1c7215c41106324f3f0dfebc9d0242d0d0867294685f15051def"
+  },
+  "manifest_sha256": {
+    "v6/chomsky_v6_ext_L512_L1024_sealed.jsonl": "2b34534e10b57b8f3c659630460951a0b52e69ceaea5d0bef00cf04389b8984a",
+    "v6/arith_v6_ext_256_512d_sealed.jsonl": "31f0fa66e9766a1a3191ace83bfadfcafb559099c94d6488e05f75a68bceebd5",
+    "v6/mquake_v6_catB_2hop_full240.jsonl": "62b4701cfed5059747b04f58278cefd040e828d91c939e52c82489bf8ababa03",
+    "v6/mquake_v6_catB_3hop_disjoint.jsonl": "035ea6daa19b2181328b7e3935c1d7447301b92af77dbecc1573277f20d8eb64",
+    "v5/cf_train.jsonl": "d3d3d842bec64db3f1f40de0653d51c291a43869e355776529b73c32c94336c1",
+    "v5/cf_dev_500.jsonl": "b5377212cba14460df7f8be322897dc07b3b2bc92f86857d3752fd7c264eea0f",
+    "v5/cf_test_500_sealed.jsonl": "625e968ed174d74bd9ff98a2015a6a8991ea0a6e6014d251330b9d3a883943ed",
+    "v5/chomsky_test_4000_sealed.jsonl": "e477bf585277bf43d6d6f873907130fde8f4d2fc334903c9404afd8d8a82fcec",
+    "v5/arith_test_500_sealed.jsonl": "6cbf88c92381a0b820d88d6bcf4c21e806b0b0e9df9c6f7169d82fbe812c82b1"
+  }
+}
