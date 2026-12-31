@@ -1,179 +1,106 @@
-# NeumannNet-WSP (`v6.0` + `v5.4`): Programmable-by-Design Dual-Rail Neural Von Neumann Architecture
+# NeumannNet-WSP (`v6.1` + `v6.0` + `v5.4`): Programmable-by-Design Dual-Rail Neural Von Neumann Architecture
 
+[![v6.1 Audit Status](https://img.shields.io/badge/GPT--6.3--Astra%20v6.1%20Gate--2-PASS%20(11%2F11%20CLOSED)-brightgreen)](docs/INDEPENDENT_V61_FINAL_AUDIT.md)
 [![v6.0 Audit Status](https://img.shields.io/badge/GPT--6.3--Astra%20v6.0%20Gate--2-PASS%20(14%2F14%20CLOSED)-brightgreen)](docs/INDEPENDENT_V6_FINAL_AUDIT.md)
 [![v5.4 Audit Status](https://img.shields.io/badge/Opus%205.5%20v5.4%20Gate--2-PASS%20WITH%20MINOR%20NOTES-brightgreen)](docs/OPUS55_V5_FINAL_AUDIT.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](requirements.txt)
-[![PyTorch 2.6+](https://img.shields.io/badge/PyTorch-2.6%2B-ee4c2c.svg)](requirements.txt)
+[![PyTorch 2.5+](https://img.shields.io/badge/PyTorch-2.5%2B-ee4c2c.svg)](requirements.txt)
 
-Official reproducible code, SHA-256 locked benchmark manifests, raw blind-agent trajectories, per-case evaluation traces, sealed `Qwen3-4B` results, publication figures (SVG + 300 DPI PNG), full technical reports, and independent adversarial audit archives for **NeumannNet v6.0** (and its preserved **v5.4** baseline) — a Dual-Rail Neural Von Neumann architecture built specifically for exact, quantization-invariant **Weight-Space Programming (WSP)** without backpropagation.
+Official reproducible code, 9 SHA-256 locked benchmark manifests, 53 byte-exact per-case JSONL execution traces (including 100% untruncated lossless `PAL-2048` & `Thinking-16k` proof-of-answer traces), sealed `Qwen3-4B` & `Llama-3.1-8B-Instruct` results, publication figures (SVG + 300 DPI PNG), complete technical reports, and independent adversarial audit archives for **NeumannNet v6.1** (preserving immutable **v6.0** and **v5.4** anchors) — a Dual-Rail Neural Von Neumann architecture engineered for exact, quantization-invariant **Weight-Space Programming (WSP)** and zero-contamination multi-hop factual editing without backpropagation.
 
-> **Read the Full Technical Reports & Independent Forensic Audits**:
-> - **NeumannNet v6.0 Technical Report** (`v2.1`, 3 Algebraic Upgrades + Full Closure): [`docs/NEUMANN_V6_REPORT.md`](docs/NEUMANN_V6_REPORT.md)
-> - **NeumannNet v6.0 Independent Forensic Audit** (`GPT-6.3-Astra`, `effort=xhigh`, Rounds 1–5, **`PASS WITH MINOR NOTES — 14/14 CLOSED`**): [`docs/INDEPENDENT_V6_FINAL_AUDIT.md`](docs/INDEPENDENT_V6_FINAL_AUDIT.md)
-> - **NeumannNet v5.4 Technical Report** (Pillar A Same-Agent Blind Showdown + Pillar B Living `Qwen3-4B`): [`docs/NEUMANN_PHASE5_V5_NONTOY_REPORT.md`](docs/NEUMANN_PHASE5_V5_NONTOY_REPORT.md)
-> - **NeumannNet v5.4 Independent Forensic Audits** (`Claude Opus 5.5`, `effort=high`): [`docs/OPUS55_V5_PREFLIGHT_AUDIT.md`](docs/OPUS55_V5_PREFLIGHT_AUDIT.md) · [`docs/OPUS55_V5_FINAL_AUDIT.md`](docs/OPUS55_V5_FINAL_AUDIT.md)
-
----
-
-## 1. What's New in `NeumannNet v6.0` (Three Zero-Parameter Algebraic Upgrades, `-22.81%` Trainable Params)
-
-![Fig 0: NeumannNet v6.0 Dual-Rail Architecture & Three Algebraic Upgrades](figures/fig0_neumann_v6_architecture.png)
-
-*(Editable vector source: [`figures/fig0_neumann_v6_architecture.svg`](figures/fig0_neumann_v6_architecture.svg) · generator: [`scripts/render_arch_v6_diagram.py`](scripts/render_arch_v6_diagram.py))*
-
-![Fig 15: NeumannNet v6.0 Three Algebraic Upgrades & Closure-Verified Scorecard](figures/fig15_neumann_v6_breakthroughs.png)
-
-Starting from the immutable **v5.4** baseline (`5,768,681` trainable motherboard parameters), **v6.0** replaces three structural bottlenecks with mathematically derived, **zero-trainable-parameter** algebraic operators — cutting trainable motherboard parameters by **`-1,315,840` (`-22.81%`)** (`5,768,681 -> 4,452,841` total = `0.1107%` of frozen `Qwen3-4B`, `4,324,289` active calibrated; `0` trainable params added by `CanonHadamardScanBridgeV6` or `OrthogonalSubspaceWriteBackV6`, with `+17.25 MB` FP32 OSLW basis/slot buffers) and eliminating the final FP32 arithmetic island (`0` active-path float upcasts in `native_bf16`):
-
-1. **Algebraic Upgrade 1 — `O(log₂ T)` Dyadic Semigroup Scan & Kogge-Stone Carry-Lookahead (`core_v6.py`)**: Replaces v5.4's `O(T)` fixed-horizon shift loop (`T_max = 300`, `0%` past `L=300`) with exact associative semigroup doubling (`d = 1, 2, 4, …, 512`, `10` steps for `T = 1,024`) and Kogge-Stone carry-lookahead — unlocking **100% zero-retrain exact extrapolation to `L = 1,024` (Chomsky) and `512`-digit worst-case carry (`999…9 + 1`)** in both `native_bf16` and `MB-W8A8 / BB-W8A16`, plus **`4.33×` (`BF16`) / `7.73×` (`W8A8`) full-wrapper CUDA-synced speedup** on L4 (`29.9×` core-only).
-2. **Algebraic Upgrade 2 — Zero-Parameter Canonical Hadamard Multi-Width Scan (`qwen_dualrail_v6.py`)**: Deletes v5.4's learned `1.32M`-parameter `Span-MAR` pointer network and instead runs a deterministic space-canonicalized bipolar Hadamard n-gram scan (`w = 1..8`) over frozen token embeddings — scaling Wikipedia `CounterFact` from `M = 500` to **`M = 2,000` concurrent edits** with **`-31.5%` fewer slot rows** (`1.37×` vs `2.00×`), **`minH = 92` (`M=500`) / `52` (`M=2,000`)** (`0` collisions `≤ 32`), **`S = 90.21% ± 0.15%` (`M=500`) / `90.17% ± 0.15%` (`M=2,000`)** (`+2.85 pp` over v5.4, `PS +6.03 pp`), **`4/340` (`1.18%`) stratified 34-relation SSDR**, and exact **`0.000000` full-path surgical deletion** (`FIRST / MIDDLE multi-row BPE / FINAL` rows).
-3. **Algebraic Upgrade 3 — Strictly-Causal Mid-Layer Orthogonal Subspace Latent Write-Back (`OSLW`, `qwen_dualrail_v6.py`)**: Projects W8-quantized target entity coordinates `c_new ∈ [-4, +4]²⁵⁶` back into frozen `Qwen3-4B` layers `(8, 12, 16)` strictly inside an orthonormal 256-d entity subspace `Q_ℓ` fit on a **recursively purged `N = 3,200` `CF-Train` pool** (`0` overlap across all 10 eval/nested-hop role sets) — pushing **strictly-causal 0-CoT multi-hop `MQuAKE Cat-B`** (pre-frozen banks, fixed tokenized negation-aware scoring) from actual measured v5.4 **`2.08%` (`5/240`)** to **`51.67%` (`124/240`, `69.94%` conditional `114/163`, McNemar `p = 9.18 × 10⁻³⁵`)** on 2-hop and **`0.99%` (`2/202`)** to **`19.80%` (`40/202`, `54.69%` conditional `35/64`, `p = 7.28 × 10⁻¹²`)** on **unseen disjoint 3-hop**, with **`0.000000` prefix causality** and tiny general-corpus retention cost (`ΔWT103 = +0.0458`, `ΔFineWeb = +0.0222`, `ARC -0.20 pp`, `BoolQ/MMLU 0.00 pp`).
-
-### `v5.4` vs. `v6.0` Head-to-Head Scorecard (Frozen `Qwen3-4B`, `W_0` SHA-Locked Unchanged)
-
-| Benchmark / Hardware Invariant (Exact Scope Labeled) | `NeumannNet v5.4` (Measured) | `NeumannNet v6.0` (Measured) | Delta / Verification |
-| :--- | :---: | :---: | :--- |
-| **Trainable Motherboard Params** (total / active cal.) | `5,768,681` (`0.1434%`) | **`4,452,841` / `4,324,289`** (`0.1107%`) | **`-1,315,840` (`-22.81%`)** (`+17.25 MB` OSLW buffers) |
-| **Active-Path `native_bf16` Float Upcasts** | `1` (`decode_mar_logits`) | **`0`** (`51` reg. / `21` exec. hooks) | Exact `1/16 = 0.0625` BF16 scaling |
-| **Chomsky `L=5..256` (`4,000`, 3 seeds) & `L=512..1024` (`400`)** | `100.0%` (`L≤256`) · **`0/160`** (`L=512..1024`) | **`100.00%` (`12,000/12,000`)** · **`160/160` (`100%`)** | Zero-retrain `O(log₂ T)` extrapolation (`BF16` & `W8A8`) |
-| **Aligned BCD Addition (`256d/512d` & `512d` Worst Carry)** | `100%` (`≤128d`) · **`0/5`** (`512d` `999…9+1`) | **`100%` (`25/25`)** · **`5/5` (`100%`)** | `10`-step Kogge-Stone (`0.000` error) |
-| **Full-Wrapper Latency (`255` chars, CUDA-synced L4)** | `369.17 ms` (`BF16`) · `906.80 ms` (`W8A8`) | **`85.34 ms` (`4.33×`)** · **`117.27 ms` (`7.73×`)** | Core-only slot speedup: `29.9×` |
-| **CounterFact `M=500` / `M=2,000` (`MB-W8A8`, 3 seeds)** | `S=87.36%` (`997` rows, `minH=13`) · `M=2k` N/A | **`90.21%`** (`683` rows, `minH=92`) · **`90.17%`** (`2,740` rows, `minH=52`) | **`+2.85 pp`** (`PS +6.03 pp`), `-31.5%` rows, `SSDR 4/340 (1.18%)` |
-| **Full-Path Surgical Deletion (`FIRST/MID/LAST`, `M=500`)** | Core-level only | **`0.000000`** max diff on `499/499` survivors (`BF16` & `W8A8`) | Exact `0.000000` Base revert & restore |
-| **0-CoT `MQuAKE Cat-B` 2-Hop (`n=240` full / `163` cond.)** | `2.08%` (`5/240`) / `0.61%` (`1/163`) | **`51.67%` (`124/240`) / `69.94%` (`114/163`)** (`W8A8`) | McNemar `p = 9.18 × 10⁻³⁵` (tokenized negation-aware) |
-| **0-CoT `MQuAKE Cat-B` Unseen 3-Hop (`n=202` full / `64` cond.)** | `0.99%` (`2/202`) / `0.00%` (`0/64`) | **`19.80%` (`40/202`) / `54.69%` (`35/64`)** (`W8A8`) | McNemar `p = 7.28 × 10⁻¹²` (`0.000000` prefix causality) |
-| **Simultaneous Base Retention (All 4 Banks Incl. Active OSLW)** | `ΔWT103 +0.0010`, `ΔQA 0.00 pp` (no OSLW) | `ΔWT103 +0.0458`, `ΔFW +0.0222`, `ARC -0.20 pp`, `BoolQ/MMLU 0.00 pp` | Unmount `1.880 ms` (`0.0` diff); **caveat:** same-subj unrelated `39/40` altered |
+> **Full Technical Reports & Independent Forensic Audits**:
+> - **NeumannNet v6.1 Audit-Closed Technical Report (`v2.0`)**: [`docs/NEUMANN_V61_FINAL_REPORT.md`](docs/NEUMANN_V61_FINAL_REPORT.md)
+> - **NeumannNet v6.1 Independent Forensic Audit** (`GPT-6.3-Astra`, `effort=xhigh`, Rounds 1–4, **`PASS — 11/11 CLOSED`**): [`docs/INDEPENDENT_V61_FINAL_AUDIT.md`](docs/INDEPENDENT_V61_FINAL_AUDIT.md)
+> - **NeumannNet v6.0 Technical Report & Audit** (`GPT-6.3-Astra`, `14/14 CLOSED`): [`docs/NEUMANN_V6_REPORT.md`](docs/NEUMANN_V6_REPORT.md) · [`docs/INDEPENDENT_V6_FINAL_AUDIT.md`](docs/INDEPENDENT_V6_FINAL_AUDIT.md)
+> - **NeumannNet v5.4 Technical Report & Audits** (`Claude Opus 5.5`): [`docs/NEUMANN_PHASE5_V5_NONTOY_REPORT.md`](docs/NEUMANN_PHASE5_V5_NONTOY_REPORT.md) · [`docs/OPUS55_V5_FINAL_AUDIT.md`](docs/OPUS55_V5_FINAL_AUDIT.md)
+> - **Verified Bibliography (36 real 1973–2026 papers) & Venue Plan**: [`paper/verified_references.json`](paper/verified_references.json) · [`paper/VENUE_RECOMMENDATIONS.md`](paper/VENUE_RECOMMENDATIONS.md)
 
 ---
 
-## 2. Preserved `v5.4` Foundation (Pillar A Same-Agent Blind Showdown & Pillar B Baselines)
+## 1. What's New in `NeumannNet v6.1` (Final Camera-Ready Closure, Gate-2 `PASS` 11/11)
 
-### Pillar A — Same-Agent Controlled Direct Weight-Writing Showdown (`StdTrans-WSP` vs. `NeumannNet-WSP`, Zero Compiler)
-![Fig 13: Pillar A Same-Agent Blind Direct Weight-Writing Showdown](figures/fig13_pillarA_same_agent_wsp_showdown.png)
+![Fig 16: NeumannNet v6.1 Audit-Closed Benchmark Summary](figures/fig16_v61_sota_and_cross_backbone.png)
 
-Under SHA-256 frozen, length-matched spec cards (`3,497` vs `3,754` chars, `n = 5` blind trials × `7` tasks including anti-bias `T7: In-Context Associative Recall`), the **same frontier model (`Gemini Neon XHigh`)** writes raw weight tensors directly with **zero compiler**:
+*(Vector source: [`figures/fig16_v61_sota_and_cross_backbone.svg`](figures/fig16_v61_sota_and_cross_backbone.svg) · 100% JSON/trace-driven generator: [`neumann_net/v6_1/plot_v61_final_figures.py`](neumann_net/v6_1/plot_v61_final_figures.py))*
 
-| Arm (`Gemini Neon XHigh`, `n=5`, Zero Compiler) | `FP32` OOD (`T1–T7`) | `Native BF16` OOD | **`True W8A8` OOD (`T1–T7`)** [`95%` Boot CI] | `max \|W\|` (med) | `max \|Attn β\|` | Paired McNemar vs `B1` |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **`A2`: Fixed StdTrans** *(Dual-Rail Gift)* | `100.00%` | `91.28%` | **`79.66%`** `[71.02, 88.31]` (`L=256` Cycle5 `21.6%`) | `156.0` (`4.0`) | **`1.105×10⁸`** | **`p = 4.88e-4`** (`p_adj = 9.77e-4`) |
-| **`A3`: Looped StdTrans** *(Giannou+23)* | `100.00%` | `100.00%` | **`91.15%`** `[84.00, 98.29]` (`128d` Add `44.1%`) | `160.0` (`4.0`) | `359.2` | `p = 0.125` (NS at `n=5`) |
-| **`B1`: `NeumannNet` Raw** *(Zero Compiler)* | **`100.00%`** | **`100.00%`** | **`100.00%`** `[100.0, 100.0]` (`175/175`, incl. `T7`) | **`12.88`** (`2.5`) | **`0` (N/A)** | Reference winner |
+Building directly above the Gate-2 audited **v6.0** algebraic core (zero trainable parameters added!), **NeumannNet v6.1** resolves all three remaining scientific & systems challenges and passes **GPT-6.3-Astra (`effort=xhigh`)** independent forensic auditing with **11/11 findings CLOSED**:
 
-- **Same-GPU 60-Block Shared-Residual Graft Control**: Grafting `NeumannNet` (`B0`) into a shared 224-d residual subspace of `Qwen3-4B` Layer 24 spikes `WT103_60` PPL by **`+10.7246`** (`A1` StdTrans KV-256: `+0.0067`), strongly indicating that **Dual-Rail physical isolation** is required to host a bounded digital WSP core.
-- **Pillar B `v5.4` Baselines** (see [`figures/fig14_neumann_v5_real_benchmarks_4b.png`](figures/fig14_neumann_v5_real_benchmarks_4b.png)): `Qwen3-4B` 0-shot (`33.1%`), 3-shot (`33.6%`), Thinking-16k (strict non-truncated UB `≤ 37.5%`, `653.2 s/prompt`), `RAG-Prepend` (`S = 64.78%`), and `LoRA (r=16) + 50% WT103 Replay` (`S = 53.48%`, `336 s`).
+1. **Zero-Parameter Causal `L0` Relation-Gated OSLW (`RG-OSLW v2`) on Strictly Untouched Holdouts**:
+   - Eliminates `v6.0`'s `39/40 (97.5%)` same-subject unrelated interference using **0 trainable parameters**, **zero prompt-string dependency**, and centered static `L0` token embeddings (`hs[0]`, causal local window `W_ctx = 16`).
+   - Calibrated strictly on `dev-60` and frozen (`re_tuned_on_holdout = False`), then evaluated on strictly entity-disjoint holdouts **`mq_2h_disj179`** (`179` cases after dropping `case_id=641` -> `0` case-ID & `0` entity overlap with `dev-60`) and **`mq_3h_disjoint202`** (`202` cases) under ONE locked common eligibility mask (all downstream hop generations saved):
+     - **`Qwen3-4B` (Simulated `MB-W8A8 / BB-W8A16`)**: **`60.71%` (`68/112`)** common-cond / **`43.02%` (`77/179`)** full 2-hop (**`1.74×` / `1.64×` `AlphaEdit`**, paired McNemar `p = 8.17 × 10⁻⁵` / `1.35 × 10⁻⁴`) and **`39.06%` (`25/64`)** / **`13.86%` (`28/202`)** 3-hop (**`2.27×` / `2.00×` `AlphaEdit`**, `p = 5.19 × 10⁻⁴` / `1.31 × 10⁻³`).
+     - **Brand-new unseen-template controls (`mq_2h_disj179[:40]` subjects, BF16 & W8 baseline/edited texts saved)**: `Untouched Generic-Short-40` altered **`0/40`** (vs `39/40` ungated OSLW), `Untouched Generic-Rich-40` **`2/40`** (vs `38/40`), `Untouched DiffRel-80` **`7/80`** fired & altered (vs `71/80`), **`0/40`** mid-prompt & full-prompt adversarial prefix-causality gate mismatches, and unified simultaneous 4-bank retention **`ΔWT103 = +0.0044`**, **`ΔFineWeb = +0.0156`**, **`ΔARC / ΔBoolQ / ΔMMLU = 0.00%`**.
+2. **2023–2026 Editing & Reasoning SOTA Showdown on Identical Frozen `Qwen3-4B`**:
+   - **Mass Knowledge Editing (`Exp-2A`, `A100-40GB`, `40,000/40,000` CF probes zero-mismatch)**: Dev-tuned `AlphaEdit` (ICLR'25 Oral), `MEMIT` (ICLR'23 Oral), adapted `WISE (L24)` (NeurIPS'24), and `IKE` + adapted `MeLLo-Lite` (EMNLP'23). On `CounterFact` first-token preference harmonic score `S` (`M=2,000` bank, simulated W8), NeumannNet (`v6.0` 3-seed) reaches **`90.17 ± 0.15%`** vs `AlphaEdit` **`83.91%`** (`686.3 s`, sequential `4×500` BF16 drops `-3.35 pp` to `80.51%`), `MEMIT` `77.62%` (`ΔWT103 +87.87`, `ΔARC -66.2 pp`), `WISE` `52.20%`, and `IKE` `55.28%`. On the exact same `A100-40GB`, NeumannNet compiles `M=2,000` in **`2.14 ms`** slot-install (**`~321,287×`** faster than `AlphaEdit`) and **`3.04 s`** end-to-end key-build+install (**`~226×`** faster), with `0.000000` sequential drift and exact `0.000000` logical-edit surgical deletion.
+   - **Algorithmic & Arithmetic Reasoning (`Exp-2B Verified Closure`, `A100-80GB`, 3-way `W_0` & all 8 pinned HF snapshot files verified unchanged)**: 100% untruncated lossless traces (`PAL-2048` `n=180`, `Thinking-16k` `n=100`). `Thinking-16k` suffers `67.3% / 87.5% / 100.0%` truncation (`25.0% / 12.5% / 0.0%` strict accuracy, `13.28–17.41 batch s/item`, `126.7–127.7 s` `bs=1`, `14,059.5` pooled tokens/item); external Python `PAL-2048` reaches `100.0% / 100.0% / 97.5%` (`ar512d_19` omits one `'0'` at index 246 of operand `B`, `1.27–4.92 batch s/item`, `15.1–28.9 s` `bs=1`). NeumannNet achieves **100.00%** across `4,000 × 3s` Chomsky (`L<=256`), `400 × 3s` (`L<=1,024`), and `550 × 3s` Arith (`<=512d`) in **`68.9 / 84.6 / 168.5 ms`** (`A100-40GB` `bs=1` BF16, 1 forward pass, 0 tools/CoT).
+3. **Cross-Backbone Family Generalization on Frozen `Llama-3.1-8B-Instruct` (`8.03B`, Seed-0)**:
+   - Shared motherboard architecture (**`0.0747%`** active calibrated / **`0.0773%`** total of `W_0`) reproduces every invariant: `M2 = 257/257`, `M9 = 0.2855%` (max drift `15 <= 16`), **100.00%** Chomsky `L<=1,024` & `512d` carry, **`54.36 ms` (`6.47×`) BF16 / `81.48 ms` (`10.74×`) W8** at `L=255`, **`CF-2000 S = 91.51%`** (W8, `-0.04 pp` vs `M=500`), F01 logical-edit deletion `499/499 diff=0.0`, untouched holdout **`55.56%` (`80/144`)** common-cond / **`47.49%` (`85/179`)** full 2-hop, unseen controls Short **`0/40`** / Rich **`1/40`** / DiffRel **`6/80` fired, `4/80` altered**, **`0/40`** mid/full adversarial causality mismatches, unified 4-bank retention **`ΔWT103 = +0.0042`**, **`ΔFineWeb = +0.4186`**, **`ΔARC / ΔBoolQ / ΔMMLU = 0.00%`** (`82.6% / 81.2% / 67.0%`), and **`2.029 ms`** exact zero-residue unmount.
 
 ---
 
-## 3. Environment Setup
+## 2. Architecture Overview (`v5.4` → `v6.0` → `v6.1`)
 
-Tested on **Python 3.10–3.13**, **PyTorch 2.6–2.8** (CUDA 12.1–12.6 or CPU), **Linux / Windows / Google Colab**:
+![Fig 0: NeumannNet v6.0/v6.1 Dual-Rail Architecture & Algebraic Operators](figures/fig0_neumann_v6_architecture.png)
+
+*(Vector source: [`figures/fig0_neumann_v6_architecture.svg`](figures/fig0_neumann_v6_architecture.svg) · Pillar A showdown: [`figures/fig13_pillarA_same_agent_wsp_showdown.png`](figures/fig13_pillarA_same_agent_wsp_showdown.png) · v6.0 scaling: [`figures/fig15_neumann_v6_breakthroughs.png`](figures/fig15_neumann_v6_breakthroughs.png))*
+
+---
+
+## 3. Quickstart & 10-Second One-Command Read-Only CPU Verification (20 Checks)
+
+Tested on **Python 3.10–3.13**, **PyTorch 2.5–2.8** (CUDA 12.1–12.6 or CPU), **Linux / Windows / Google Colab**:
 
 ```bash
 git clone https://github.com/754717731/NeumannNet-WSP.git
 cd NeumannNet-WSP
-python -m venv .venv
-source .venv/bin/activate        # Windows PowerShell: .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
-```
-
-*(For GPU runs with `Qwen/Qwen3-4B`, set `HF_HOME` / `TORCH_HOME` as desired, or point `NEUMANN_V6_MODEL_ID` / `NEUMANN_V5_MODEL_ID` to a local checkpoint directory.)*
-
----
-
-## 4. Step-by-Step Reproduction Guide
-
-### Tier 1 — 15-Second One-Command CPU Verification (`v5.4` + `v6.0`, No GPU / No Downloads)
-Runs **15 automated integrity, algebraic, trace-recount, and plotting checks** covering all 9 locked manifests, pure-tensor AST audits, `M2` 257/257 Hamming, `v6.0` Dyadic `MOD_ARITH_5` (`L=1,023`), Kogge-Stone `512`-digit worst-case carry, `F01` active-index surgical deletion, exact pairwise `minH` on packed 256-bit key banks (`92` / `52`), `F04` 1,768-decision MQuAKE R3 trace recount, `F05` 3,200-entity 10-way zero-overlap check, `F09` 1,000-NS & 340-SSDR trace recount, and regeneration of `fig13`, `fig14`, and `fig15`:
-
-```bash
 python scripts/verify_repro.py
 ```
 
-### Tier 2 — Pillar A Blind-Agent Full Re-Evaluation (CPU or GPU, ~2–5 min)
+`scripts/verify_repro.py` runs **20 strictly read-only forensic checks in ~10 seconds on CPU** (zero GPU, zero model downloads, zero repository file mutations), verifying:
+- The transitive SHA-256 release ledger (`results/v6_1/v61_release_ledger.json`) & all **53/53** embedded per-case trace SHA-256 hashes;
+- Fail-closed lock verification of all **9/9** manifests + F07 negative controls + pure-tensor AST audits on all 5 core modules;
+- Live CPU execution of `M2` 257/257 integer-Hamming gates (5 precision modes), `v6.0` Dyadic `MOD_ARITH_5` (`L=1,023`), Kogge-Stone `512d` worst-case carry, `F01` active-index scan surgical deletion (`0.000000` diff), and `F12` simultaneous 2-slot active crosstalk (`0.000000`);
+- Packed 256-bit key bank exact pairwise `minH` (`Qwen 92/52`, `Llama 94/88`), 10-way recursive 3,200-entity SVD zero-overlap firewall, Pillar A exact McNemar `p`-values, **40,000/40,000** Exp-2A CounterFact probes, B01 untouched split disjointness, **3,810** untouched MQuAKE + common-mask SOTA decisions, **320** unseen-template control texts, **80** mid/full adversarial causality records, lossless `zlib+b64` decode of all **180 PAL + 100 Thinking** traces + 3-way `W_0` / 8-file snapshot hash equality, and read-only Fig 16 smoke rendering!
+
+### Full GPU Re-Execution Suites (1× 40–80 GB GPU: A100 / L4)
 
 ```bash
-python neumann_net/v5/eval_pillarA_complete.py
-python neumann_net/v5/gate2_supplements/reeval_b1_exact.py
-```
+# v6.1 Zero-contamination untouched closure (Qwen3-4B & Llama-3.1-8B)
+python neumann_net/v6_1/exp_v61_b01_m02_m06_m07_closure.py
+python neumann_net/v6_1/exp_v61_closure_llama8b.py
 
-### Tier 3 — Full Living Frozen `Qwen3-4B` Cloud/GPU Suites (1× 24 GB+ GPU: L4 / A100 / RTX 4090)
+# v6.1 Editing SOTA (AlphaEdit / MEMIT / WISE / IKE / MeLLo-Lite) & Verified Reasoning SOTA (PAL-2048 + Thinking-16k)
+python neumann_net/v6_1/exp2a_editing_sota_qwen4b.py
+python neumann_net/v6_1/exp2b_closure_verified.py
 
-```bash
-# NeumannNet v6.0 3-seed sealed suite (L4/A100, fails closed on all 9 locked manifests)
+# v6.1 Cross-backbone Llama-3.1-8B validation + L0 RG-OSLW calibration
+python neumann_net/v6_1/exp3_llama31_8b_validation.py
+python neumann_net/v6_1/exp3_llama8b_rg_oslw_l0_patch.py
+
+# Preserved v6.0 & v5.4 suites
 NEUMANN_V6_SEEDS=0,1,2 python neumann_net/v6/run_v6_qwen4b_suite.py
-
-# NeumannNet v6.0 Gate-2 closure suite (F01 deletion, live v5.4 vs v6.0, synced latency, active-OSLW retention)
-python neumann_net/v6/run_v6_gate2_closure.py
-
-# NeumannNet v6.0 Round-3 micro-closure patch (purged 3,200-entity SVD, 442 MQuAKE traces, 1,000 NS & 340 SSDR traces)
-python neumann_net/v6/run_v6_gate2_r3_patch.py
-
-# Preserved NeumannNet v5.4 baseline suite
 NEUMANN_V5_STAGE=sealed_test NEUMANN_V5_SEEDS=0,1,2 python neumann_net/v5/run_v5_qwen4b_suite.py
 ```
 
 ---
 
-## 5. Repository Structure
+## 4. Honest Scope Boundaries
 
-```text
-NeumannNet-WSP/
-├── README.md                                        # Quickstart, v6.0 + v5.4 summary & reproduction guide
-├── requirements.txt                                 # Python / PyTorch / Transformers dependencies
-├── LICENSE                                          # MIT License
-├── scripts/
-│   ├── verify_repro.py                              # 1-command 15-check CPU verifier (v5.4 + v6.0)
-│   ├── render_arch_v6_diagram.py                    # v6.0 vector SVG + 2x PNG architecture renderer
-│   └── render_arch_diagram.py                       # v5.4 vector SVG + 2x PNG architecture renderer
-├── docs/
-│   ├── NEUMANN_V6_REPORT.md                         # Full v6.0 technical report (v2.1, Gate-2 closed)
-│   ├── INDEPENDENT_V6_FINAL_AUDIT.md                # GPT-6.3-Astra Gate-2 Rounds 1–5 audit (PASS, 14/14 closed)
-│   ├── NEUMANN_PHASE5_V5_NONTOY_REPORT.md           # Full v5.4 technical report (v2.0)
-│   ├── OPUS55_V5_PREFLIGHT_AUDIT.md                 # Claude Opus 5.5 v5.4 Gate-1 pre-flight audit
-│   └── OPUS55_V5_FINAL_AUDIT.md                     # Claude Opus 5.5 v5.4 Gate-2 audit (PASS)
-├── figures/
-│   ├── fig0_neumann_v6_architecture.{png,svg}       # v6.0 dual-rail architecture & 3 algebraic upgrades
-│   ├── fig15_neumann_v6_breakthroughs.png           # v6.0 4-panel closure-verified results scorecard
-│   ├── fig0_neumann_v5_architecture.{png,svg}       # v5.4 dual-rail architecture diagram
-│   ├── fig13_pillarA_same_agent_wsp_showdown.png    # Pillar A same-agent blind showdown
-│   └── fig14_neumann_v5_real_benchmarks_4b.png      # Pillar B v5.4 living Qwen3-4B benchmarks
-├── neumann_net/
-│   ├── arch.py / eval_utils.py / v2/isa_compiler.py # Base quantized utils, pure-tensor AST verifier, BCD compiler
-│   ├── v6/
-│   │   ├── core_v6.py                               # DyadicProgramSlotV6, SlottedWSPCoreV6, Dyadic Chomsky & Kogge-Stone compilers
-│   │   ├── qwen_dualrail_v6.py                      # CanonHadamardScanBridgeV6, OrthogonalSubspaceWriteBackV6, NeumannQwen4BV6
-│   │   ├── run_v6_qwen4b_suite.py                   # Fail-closed 9-manifest 3-seed sealed v6.0 suite
-│   │   ├── run_v6_gate2_closure.py                  # Full Gate-2 closure runner (F01/F03/F06/F10/F11)
-│   │   ├── run_v6_gate2_r3_patch.py                 # R3 micro-closure runner (F02/F04/F05/F08/F09)
-│   │   ├── plot_v6_figures.py                       # 100% JSON-driven Fig 15 renderer
-│   │   └── manifests/                               # 4 sealed v6 JSONLs + MANIFEST_SHA256.json + V5_MANIFEST_SHA256.json
-│   └── v5/                                          # Complete immutable v5.4 code, manifests, trajectories & supplements
-└── results/
-    ├── colab_v6_qwen4b/                             # v6.0 sealed, closure & R3 patch JSONs, ledgers & per-case JSONL traces
-    ├── v6_probes/                                   # v6.0 mathematical probe & RSI iteration JSONs
-    ├── colab_v5_qwen4b/                             # v5.4 sealed, dev pilot, Gate-2 supplement & M2 JSONs
-    └── v5_pillarA/                                  # Pillar A master, Neon & whitelisted Qwen3.5-9B JSONs
-```
+1. **Simulated Numerical Quantization (`MB-W8A8 / BB-W8A16`)**: Applies round-clamp-rescale before floating-point `F.linear` (numerical quantization scope, not custom INT8 TensorCore kernels).
+2. **Execution Modes**: Algorithmic slots (`Slots 2 & 4`) execute in a single forward pass (`0` generated tokens), whereas MQuAKE multi-hop QA uses 0-CoT greedy autoregressive generation (`generate(max_new_tokens=16)`).
+3. **Unaligned Natural Arithmetic & Residual Unseen-Template Firing**: Aligned columnar addition reaches 100% up to `512d`, while natural inline `A+B=` does not trigger Slot 2 (`CE=0/20`). Zero-parameter `L0` gating achieves `0/40` on `Untouched Generic-Short-40` on both backbones, with small residual rates on `Untouched Generic-Rich-40` (`2/40` Qwen, `1/40` Llama) and `Untouched DiffRel-80` (`7/80` Qwen; `6/80` fired / `4/80` altered Llama).
+4. **Hardware & Seed Scopes**: `Qwen3-4B` core Chomsky/Arith/CounterFact accuracy comes from the 3-seed `v6.0` L4 anchor; `Exp-2A` / `Part-1A Qwen` / `Exp-3` ran on `A100-40GB`, while `Part-1B Llama` / `Exp-2B Verified Closure` ran on `A100-80GB`; `Llama-3.1-8B` and `v6.1` closure runs use seed 0.
+5. **Double-Blind Manuscript Protection**: The unpublished Word manuscript `.docx` is withheld from this public repository to preserve double-blind peer-review anonymity while all reproducible code, locked manifests, 53 execution traces, technical reports, figures, and bibliography are publicly verified here.
 
 ---
 
-## 6. Explicit Limitations & Scope Boundaries
-
-In full alignment with both Gate-2 forensic audits (`docs/INDEPENDENT_V6_FINAL_AUDIT.md` and `docs/OPUS55_V5_FINAL_AUDIT.md`), we explicitly document current boundaries:
-1. **Simulated Quantization**: `w8_pc`, `w8_pt`, and `w8a8` evaluate numerical fake-quantization robustness (with frozen `Qwen3-4B` backbone weights W8 / activations BF16); they do not establish hardware INT8 kernel speedups or reduced VRAM.
-2. **Relation-Unconditional Mid-Layer OSLW (`F10`)**: Because zero-shot orthogonal-complement cosine relation gating was falsified (`0.1946` vs `0.1978`), mid-layer OSLW triggers on entity span match (`k_max = 16`, up to 8-token spans). General-corpus retention stays strong (`ΔWT103 = +0.0458`, `ARC -0.20 pp`, `BoolQ/MMLU 0.00 pp`), but asking an unrelated question directly about a mounted edited subject alters **`39/40`** responses. Open-vocabulary relation conditioning for mid-layer OSLW remains an open problem.
-3. **2-Hop Dev Overlap vs. Confirmatory Disjoint 3-Hop (`F04`)**: The `240`-case 2-hop pool includes `60` cases inspected during Probe 3 / RSI-1–2; confirmatory unseen multi-hop generalization rests strictly on the disjoint `3-hop` split (`202` full pool / `64` conditional).
-4. **Natural Unaligned Arithmetic & Single-Hop Fluency Scope**: `v6.0` solves aligned right-to-left addition up to `512` digits (`100%` random & worst-carry); natural unaligned `A+B=` prompts require a dual-cursor pointer loop (deferred). CounterFact `ES/PS/NS/S` uses first-token log-probabilities (`NS` over 2 neighbor prompts/record) plus an audited `n=40` 12-token greedy fluency trace (`97.50%` boundary prefix, `7.50%` 12-tok adjacent repeat).
-5. **Deferred Baselines & Non-Zero Buffers**: `OSLW` adds `0` trainable parameters but `17.25 MB` of FP32 basis/slot buffers (`21.87 MB` primary core buffers). Safety guardrails (`BeaverTails/JBB/XSTest`), `MEMIT/GRACE/WISE`, large-`n` vLLM `Thinking-16k`, and `2048`-token `PAL` remain future work.
-
----
-
-## 7. Citation
+## 5. Citation
 
 ```bibtex
 @misc{neumannnet_wsp_2026,
-  title  = {NeumannNet-WSP: Programmable-by-Design Dual-Rail Neural Von Neumann Architecture for Quantization-Invariant Weight-Space Programming},
+  title  = {NeumannNet: Programmable-by-Design Dual-Rail Neural Von Neumann Architecture for Quantization-Invariant Weight-Space Programming and Multi-Hop Factual Editing},
   author = {flyingcx},
   year   = {2026},
   url    = {https://github.com/754717731/NeumannNet-WSP}

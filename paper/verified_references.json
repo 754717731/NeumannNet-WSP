@@ -1,0 +1,295 @@
+{
+  "schema": "verified_references_v1",
+  "verified_date": "2026-12-31",
+  "note": "Every entry below was explicitly verified via web search for exact title, authors, venue, year, and arXiv/publication identifier. Zero unverified or fabricated citations.",
+  "references": [
+    {
+      "key": "vaswani2017attention",
+      "authors": "Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, and Illia Polosukhin",
+      "year": 2017,
+      "title": "Attention Is All You Need",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
+      "id": "arXiv:1706.03762"
+    },
+    {
+      "key": "kogge1973parallel",
+      "authors": "Peter M. Kogge and Harold S. Stone",
+      "year": 1973,
+      "title": "A Parallel Algorithm for the Efficient Solution of a General Class of Recurrence Equations",
+      "venue": "IEEE Transactions on Computers, C-22(8):786–793",
+      "id": "DOI:10.1109/TC.1973.5009159"
+    },
+    {
+      "key": "blelloch1990prefix",
+      "authors": "Guy E. Blelloch",
+      "year": 1990,
+      "title": "Prefix Sums and Their Applications",
+      "venue": "Technical Report CMU-CS-90-190, School of Computer Science, Carnegie Mellon University",
+      "id": "CMU-CS-90-190"
+    },
+    {
+      "key": "weiss2021thinking",
+      "authors": "Gail Weiss, Yoav Goldberg, and Eran Yahav",
+      "year": 2021,
+      "title": "Thinking Like Transformers",
+      "venue": "Proceedings of the 38th International Conference on Machine Learning (ICML)",
+      "id": "arXiv:2106.06981"
+    },
+    {
+      "key": "hu2022lora",
+      "authors": "Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, and Weizhu Chen",
+      "year": 2022,
+      "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+      "venue": "International Conference on Learning Representations (ICLR)",
+      "id": "arXiv:2106.09685"
+    },
+    {
+      "key": "meng2022rome",
+      "authors": "Kevin Meng, David Bau, Alex Andonian, and Yonatan Belinkov",
+      "year": 2022,
+      "title": "Locating and Editing Factual Associations in GPT",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
+      "id": "arXiv:2202.05262"
+    },
+    {
+      "key": "meng2023memit",
+      "authors": "Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, and David Bau",
+      "year": 2023,
+      "title": "Mass-Editing Memory in a Transformer",
+      "venue": "International Conference on Learning Representations (ICLR, Oral)",
+      "id": "arXiv:2210.07240"
+    },
+    {
+      "key": "deletang2023chomsky",
+      "authors": "Grégoire Delétang, Anian Ruoss, Jordi Grau-Moya, Tim Genewein, Li Kevin Wenliang, Elliot Catt, Chris Cundy, Marcus Hutter, Shane Legg, Joel Veness, and Pedro A. Ortega",
+      "year": 2023,
+      "title": "Neural Networks and the Chomsky Hierarchy",
+      "venue": "International Conference on Learning Representations (ICLR)",
+      "id": "arXiv:2207.02098"
+    },
+    {
+      "key": "gao2023pal",
+      "authors": "Luyu Gao, Aman Madaan, Shuyan Zhou, Uri Alon, Pengfei Liu, Yiming Yang, Jamie Callan, and Graham Neubig",
+      "year": 2023,
+      "title": "PAL: Program-aided Language Models",
+      "venue": "Proceedings of the 40th International Conference on Machine Learning (ICML)",
+      "id": "arXiv:2211.10435"
+    },
+    {
+      "key": "giannou2023looped",
+      "authors": "Angeliki Giannou, Shashank Rajput, Jy-yong Sohn, Kangwook Lee, Jason D. Lee, and Dimitris Papailiopoulos",
+      "year": 2023,
+      "title": "Looped Transformers as Programmable Computers",
+      "venue": "Proceedings of the 40th International Conference on Machine Learning (ICML)",
+      "id": "arXiv:2301.13196"
+    },
+    {
+      "key": "lindner2023tracr",
+      "authors": "David Lindner, János Kramár, Sebastian Farquhar, Matthew Rahtz, Tom McGrath, and Vladimir Mikulik",
+      "year": 2023,
+      "title": "Tracr: Compiled Transformers as a Laboratory for Interpretability",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS, Spotlight)",
+      "id": "arXiv:2301.05062"
+    },
+    {
+      "key": "zhong2023mquake",
+      "authors": "Zexuan Zhong, Zhengxuan Wu, Christopher D. Manning, Christopher Potts, and Danqi Chen",
+      "year": 2023,
+      "title": "MQuAKE: Assessing Knowledge Editing in Language Models via Multi-Hop Questions",
+      "venue": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "id": "arXiv:2305.14909"
+    },
+    {
+      "key": "zheng2023ike",
+      "authors": "Ce Zheng, Lei Li, Qingxiu Dong, Yuxuan Fan, Zhiyong Wu, Jingjing Xu, and Baobao Chang",
+      "year": 2023,
+      "title": "Can We Edit Factual Knowledge by In-Context Learning?",
+      "venue": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "id": "arXiv:2305.12740"
+    },
+    {
+      "key": "hartvigsen2023grace",
+      "authors": "Thomas Hartvigsen, Swami Sankaranarayanan, Hamid Palangi, Yoon Kim, and Marzyeh Ghassemi",
+      "year": 2023,
+      "title": "Aging with GRACE: Lifelong Model Editing with Discrete Key-Value Adaptors",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
+      "id": "arXiv:2211.11031"
+    },
+    {
+      "key": "belrose2023leace",
+      "authors": "Nora Belrose, David Schneider-Joseph, Shauli Ravfogel, Ryan Cotterell, Edward Raff, and Stella Biderman",
+      "year": 2023,
+      "title": "LEACE: Perfect Linear Concept Erasure in Closed Form",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
+      "id": "arXiv:2306.03819"
+    },
+    {
+      "key": "gu2024mamba",
+      "authors": "Albert Gu and Tri Dao",
+      "year": 2024,
+      "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+      "venue": "First Conference on Language Modeling (COLM)",
+      "id": "arXiv:2312.00752"
+    },
+    {
+      "key": "gu2024pokemqa",
+      "authors": "Hengrui Gu, Kaixiong Zhou, Xiaotian Han, Ninghao Liu, Ruobing Wang, and Xin Wang",
+      "year": 2024,
+      "title": "PokeMQA: Programmable Knowledge Editing for Multi-Hop Question Answering",
+      "venue": "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "id": "arXiv:2312.15194"
+    },
+    {
+      "key": "yang2024latent",
+      "authors": "Sohee Yang, Elena Gribovskaya, Nora Kassner, Mor Geva, and Sebastian Riedel",
+      "year": 2024,
+      "title": "Do Large Language Models Latently Perform Multi-Hop Reasoning?",
+      "venue": "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "id": "arXiv:2402.16837"
+    },
+    {
+      "key": "biran2024hopping",
+      "authors": "Eden Biran, Daniela Gottesman, Sohee Yang, Mor Geva, and Amir Globerson",
+      "year": 2024,
+      "title": "Hopping Too Late: Exploring the Limitations of Large Language Models on Multi-Hop Queries",
+      "venue": "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "id": "arXiv:2406.12775"
+    },
+    {
+      "key": "wu2024reft",
+      "authors": "Zhengxuan Wu, Aryaman Arora, Zheng Wang, Atticus Geiger, Dan Jurafsky, Christopher D. Manning, and Christopher Potts",
+      "year": 2024,
+      "title": "ReFT: Representation Finetuning for Language Models",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
+      "id": "arXiv:2404.03592"
+    },
+    {
+      "key": "wang2024wise",
+      "authors": "Peng Wang, Zexi Li, Ningyu Zhang, Ziwen Xu, Yunzhi Yao, Yong Jiang, Pengjun Xie, Fei Huang, and Huajun Chen",
+      "year": 2024,
+      "title": "WISE: Rethinking the Knowledge Memory for Lifelong Model Editing of Large Language Models",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
+      "id": "arXiv:2405.14768"
+    },
+    {
+      "key": "dubey2024llama3",
+      "authors": "Abhimanyu Dubey et al. (AI @ Meta)",
+      "year": 2024,
+      "title": "The Llama 3 Herd of Models",
+      "venue": "arXiv preprint",
+      "id": "arXiv:2407.21783"
+    },
+    {
+      "key": "fang2025alphaedit",
+      "authors": "Junfeng Fang, Houcheng Jiang, Kun Wang, Yunshan Ma, Jie Shi, Xiang Wang, Xiangnan He, and Tat-Seng Chua",
+      "year": 2025,
+      "title": "AlphaEdit: Null-Space Constrained Knowledge Editing for Language Models",
+      "venue": "International Conference on Learning Representations (ICLR, Oral & Outstanding Paper)",
+      "id": "arXiv:2410.02355"
+    },
+    {
+      "key": "zhong2025mquakeremastered",
+      "authors": "Shaochen Zhong, Yifan Lu, Lize Shao, Bhargav Bhushanam, Xiaocong Du, Yixin Wan, Yucheng Shi, Daochen Zha, Yiwei Wang, Ninghao Liu, Kaixiong Zhou, Shuai Xu, Kai-Wei Chang, Louis Feng, Vipin Chaudhary, and Xia Hu",
+      "year": 2025,
+      "title": "MQuAKE-Remastered: Multi-Hop Knowledge Editing Can Only Be Advanced with Reliable Evaluations",
+      "venue": "International Conference on Learning Representations (ICLR, Spotlight)",
+      "id": "OpenReview:7U698x255n"
+    },
+    {
+      "key": "qwen2025qwen3",
+      "authors": "Qwen Team (An Yang et al.)",
+      "year": 2025,
+      "title": "Qwen3 Technical Report",
+      "venue": "arXiv preprint",
+      "id": "arXiv:2505.09388"
+    },
+    {
+      "key": "fang2026loopq",
+      "authors": "Rui Fang, Hsi-Wen Chen, Chia-Ming Cheng, and Ming-Syan Chen",
+      "year": 2026,
+      "title": "LoopQ: Quantization for Looped Language Models",
+      "venue": "arXiv preprint",
+      "id": "arXiv:2605.16343"
+    },
+    {
+      "key": "li2026quantizinglooped",
+      "authors": "Nux Li",
+      "year": 2026,
+      "title": "Quantizing Looped Transformers: Feedback Exposure and Calibration Blindness",
+      "venue": "arXiv preprint",
+      "id": "arXiv:2609.30820"
+    },
+    {
+      "key": "elsayed2026loopedwsp",
+      "authors": "Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, and Salman Khan",
+      "year": 2026,
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "venue": "arXiv preprint",
+      "id": "arXiv:2612.41432"
+    },
+    {
+      "key": "merity2017wikitext",
+      "authors": "Stephen Merity, Caiming Xiong, James Bradbury, and Richard Socher",
+      "year": 2017,
+      "title": "Pointer Sentinel Mixture Models",
+      "venue": "International Conference on Learning Representations (ICLR)",
+      "id": "arXiv:1609.07843"
+    },
+    {
+      "key": "clark2018arc",
+      "authors": "Peter Clark, Isaac Cowhey, Oren Etzioni, Tushar Khot, Ashish Sabharwal, Carissa Schoenick, and Oyvind Tafjord",
+      "year": 2018,
+      "title": "Think you have Solved Question Answering? Try ARC, the AI2 Reasoning Challenge",
+      "venue": "arXiv preprint",
+      "id": "arXiv:1803.05457"
+    },
+    {
+      "key": "clark2019boolq",
+      "authors": "Christopher Clark, Kenton Lee, Ming-Wei Chang, Tom Kwiatkowski, Michael Collins, and Kristina Toutanova",
+      "year": 2019,
+      "title": "BoolQ: Exploring the Surprising Difficulty of Natural Yes/No Questions",
+      "venue": "Proceedings of NAACL-HLT",
+      "id": "arXiv:1905.10044"
+    },
+    {
+      "key": "hendrycks2021mmlu",
+      "authors": "Dan Hendrycks, Collin Burns, Steven Basart, Andy Zou, Mantas Mazeika, Dawn Song, and Jacob Steinhardt",
+      "year": 2021,
+      "title": "Measuring Massive Multitask Language Understanding",
+      "venue": "International Conference on Learning Representations (ICLR)",
+      "id": "arXiv:2009.03300"
+    },
+    {
+      "key": "press2022alibi",
+      "authors": "Ofir Press, Noah A. Smith, and Mike Lewis",
+      "year": 2022,
+      "title": "Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation",
+      "venue": "International Conference on Learning Representations (ICLR)",
+      "id": "arXiv:2108.12409"
+    },
+    {
+      "key": "su2024roformer",
+      "authors": "Jianlin Su, Murtadha Ahmed, Yu Lu, Shengfeng Pan, Wen Bo, and Yunfeng Liu",
+      "year": 2024,
+      "title": "RoFormer: Enhanced Transformer with Rotary Position Embedding",
+      "venue": "Neurocomputing, 568:127063",
+      "id": "arXiv:2104.09864"
+    },
+    {
+      "key": "penedo2024fineweb",
+      "authors": "Guilherme Penedo, Hynek Kydlíček, Loubna Ben Allal, Anton Lozhkov, Margaret Mitchell, Colin Raffel, Leandro von Werra, and Thomas Wolf",
+      "year": 2024,
+      "title": "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS, Datasets & Benchmarks)",
+      "id": "arXiv:2406.17557"
+    },
+    {
+      "key": "deepseek2025r1",
+      "authors": "DeepSeek-AI",
+      "year": 2025,
+      "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+      "venue": "arXiv preprint",
+      "id": "arXiv:2501.12948"
+    }
+  ]
+}

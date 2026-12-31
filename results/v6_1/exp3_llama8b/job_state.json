@@ -1,0 +1,42 @@
+{
+  "job_id": "job-pilot_stage_v61_ex-3c33a7",
+  "pid": 33567,
+  "entry": "launch_exp3.py",
+  "drive_dir": "Colab_Shared/neumann_v61_llama8b",
+  "no_drive": false,
+  "sync_interval_sec": 300,
+  "kernel_keepalive_sec": 480,
+  "gh_repo": "754717731/neumann-a100-sync",
+  "auto_stop": false,
+  "state": "succeeded",
+  "finished": true,
+  "returncode": 0,
+  "started_at": "2026-12-30T18:30:15.281756+00:00",
+  "updated_at": "2026-12-30T19:02:33.597565+00:00",
+  "drive_sync": {
+    "synced": true,
+    "stage": "periodic",
+    "ismount": true,
+    "copied": 3,
+    "errors": 0,
+    "total_tracked": 9,
+    "target": "/content/drive/MyDrive/Colab_Shared/neumann_v61_llama8b",
+    "archive": null,
+    "synced_at": "2026-12-30T19:00:26.131122+00:00"
+  },
+  "github_sync": {
+    "synced": true,
+    "pushed_files": 21,
+    "repo": "754717731/neumann-a100-sync"
+  },
+  "kernel_keepalive": {
+    "interval_sec": 480,
+    "pings": 4,
+    "ok_pings": 4,
+    "last_ping_at": "2026-12-30T19:02:15.880408+00:00",
+    "mode": "ws_client_execute"
+  },
+  "auto_stop_requested": false,
+  "child_pid": 33568,
+  "finished_at": "2026-12-30T19:02:33.597539+00:00"
+}

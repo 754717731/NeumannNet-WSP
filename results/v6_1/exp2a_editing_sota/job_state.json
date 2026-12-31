@@ -1,0 +1,42 @@
+{
+  "job_id": "job-pilot_stage_v61_ex-93c369",
+  "pid": 6464,
+  "entry": "launch_exp2a.py",
+  "drive_dir": "Colab_Shared/neumann_v61_exp2a_editing_sota",
+  "no_drive": false,
+  "sync_interval_sec": 300,
+  "kernel_keepalive_sec": 480,
+  "gh_repo": "754717731/neumann-a100-sync",
+  "auto_stop": false,
+  "state": "succeeded",
+  "finished": true,
+  "returncode": 0,
+  "started_at": "2026-12-30T16:43:12.234672+00:00",
+  "updated_at": "2026-12-30T17:32:15.697426+00:00",
+  "drive_sync": {
+    "synced": true,
+    "stage": "periodic",
+    "ismount": true,
+    "copied": 2,
+    "errors": 0,
+    "total_tracked": 31,
+    "target": "/content/drive/MyDrive/Colab_Shared/neumann_v61_exp2a_editing_sota",
+    "archive": null,
+    "synced_at": "2026-12-30T17:28:29.447423+00:00"
+  },
+  "github_sync": {
+    "synced": true,
+    "pushed_files": 44,
+    "repo": "754717731/neumann-a100-sync"
+  },
+  "kernel_keepalive": {
+    "interval_sec": 480,
+    "pings": 6,
+    "ok_pings": 6,
+    "last_ping_at": "2026-12-30T17:31:13.038362+00:00",
+    "mode": "ws_client_execute"
+  },
+  "auto_stop_requested": false,
+  "child_pid": 6465,
+  "finished_at": "2026-12-30T17:32:15.697398+00:00"
+}

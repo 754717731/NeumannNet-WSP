@@ -1,0 +1,38 @@
+{
+  "completed_at_utc": "2026-12-30T19:02:32Z",
+  "elapsed_sec": 1928.7,
+  "model_id": "unsloth/Meta-Llama-3.1-8B-Instruct",
+  "results_file": "exp3_llama31_8b_results.json",
+  "results_sha256": "3730669cc00b02497eed753f54b9cd6081a77765f0bc624fd7165404571b8e87",
+  "w0_sha_unchanged": true,
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "model_config_sha256": "919225aca9cb912a1c8469da8615aeb26d5c3b9d3ed522aca7307cfe467736a4",
+  "w0_sha256_before": "ff5b9f760ca635fb291968554ffdfa3e1726091c283f5ecdb49f47d0ea74bd93",
+  "ast_and_source_sha256": {
+    "core_v6.py": {
+      "passed": true,
+      "methods_checked": 19,
+      "sha256": "366a27f0f36c91875f846e7cac76303c9da70682e1cffcaa63bf840490169d9e"
+    },
+    "qwen_dualrail_v6.py": {
+      "passed": true,
+      "methods_checked": 19,
+      "sha256": "58e065e8242cf821f3fb255e534d5e7369d1e738dd8cb474c53c99ccf5c928f2"
+    },
+    "exp3_llama31_8b_validation.py_sha256": "719f72048f353d60f6441a3365c41401c9f25dcffb10752559f1b0f5f4ccfd6d"
+  },
+  "manifest_sha256": {
+    "v6/arith_v6_ext_256_512d_sealed.jsonl": "bb352fc6dd5004fa85117d38bc202514152485376ac3688cd160d174b5a67e8d",
+    "v6/chomsky_v6_ext_L512_L1024_sealed.jsonl": "842d7def53626de00e132cda226845b6e2fe3aea29c947739153069766cdd42a",
+    "v6/mquake_v6_catB_2hop_full240.jsonl": "d79301b501105a494097179b1656db5595180b7af4dddc1ce6e8b7d1a4e9c43c",
+    "v6/mquake_v6_catB_3hop_disjoint.jsonl": "e8121cfbe89da0b2f44a733d5746636e8207cf327e1934612437417e0c1a1dde",
+    "v5/arith_test_500_sealed.jsonl": "6cbf88c92381a0b820d88d6bcf4c21e806b0b0e9df9c6f7169d82fbe812c82b1",
+    "v5/cf_dev_500.jsonl": "b5377212cba14460df7f8be322897dc07b3b2bc92f86857d3752fd7c264eea0f",
+    "v5/cf_test_500_sealed.jsonl": "625e968ed174d74bd9ff98a2015a6a8991ea0a6e6014d251330b9d3a883943ed",
+    "v5/cf_train.jsonl": "d3d3d842bec64db3f1f40de0653d51c291a43869e355776529b73c32c94336c1",
+    "v5/chomsky_test_4000_sealed.jsonl": "e477bf585277bf43d6d6f873907130fde8f4d2fc334903c9404afd8d8a82fcec"
+  },
+  "w0_sha256_after": "ff5b9f760ca635fb291968554ffdfa3e1726091c283f5ecdb49f47d0ea74bd93"
+}
